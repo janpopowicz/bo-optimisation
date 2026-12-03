@@ -1,0 +1,993 @@
+pula;metoda;numer_projektu;nazwa;koszt_pln;punkty
+01_stare_miasto.csv;miasto;BO.D1.4/26;"STARE MIASTO ZRYWA Z BETONEM";448000.00;2003
+01_stare_miasto.csv;miasto;BO.D1.19/26;"Renowacja Figury Matki Bożej";160000.00;1123
+01_stare_miasto.csv;miasto;BO.D1.21/26;"Przywróćmy dawny Park Jalu Kurka!";545000.00;1096
+01_stare_miasto.csv;miasto;BO.D1.11/26;"Sportowo na Placu Na Groblach - Otwieramy BOISKA w weekendy";52880.00;1091
+01_stare_miasto.csv;miasto;BO.D1.10/26;"Aktywny Senior darmowe zajęcia sportowe";20940.00;984
+01_stare_miasto.csv;miasto;BO.D1.7/26;"Strażacki UTV dla JRG1 - szybka pomoc medyczna nad Wisłą";290000.00;937
+01_stare_miasto.csv;miasto;BO.D1.12/26;"Aktywne wakacje";42700.00;131
+01_stare_miasto.csv;miasto;BO.D1.14/26;"Pasjonaci nauki";10800.00;106
+01_stare_miasto.csv;miasto;BO.D1.13/26;"Kreatywne wakacje";18400.00;85
+01_stare_miasto.csv;zachlanny;BO.D1.4/26;"STARE MIASTO ZRYWA Z BETONEM";448000.00;2003
+01_stare_miasto.csv;zachlanny;BO.D1.19/26;"Renowacja Figury Matki Bożej";160000.00;1123
+01_stare_miasto.csv;zachlanny;BO.D1.21/26;"Przywróćmy dawny Park Jalu Kurka!";545000.00;1096
+01_stare_miasto.csv;zachlanny;BO.D1.11/26;"Sportowo na Placu Na Groblach - Otwieramy BOISKA w weekendy";52880.00;1091
+01_stare_miasto.csv;zachlanny;BO.D1.10/26;"Aktywny Senior darmowe zajęcia sportowe";20940.00;984
+01_stare_miasto.csv;zachlanny;BO.D1.7/26;"Strażacki UTV dla JRG1 - szybka pomoc medyczna nad Wisłą";290000.00;937
+01_stare_miasto.csv;zachlanny;BO.D1.12/26;"Aktywne wakacje";42700.00;131
+01_stare_miasto.csv;zachlanny;BO.D1.14/26;"Pasjonaci nauki";10800.00;106
+01_stare_miasto.csv;zachlanny;BO.D1.13/26;"Kreatywne wakacje";18400.00;85
+01_stare_miasto.csv;dp_budzet_zl;BO.D1.4/26;"STARE MIASTO ZRYWA Z BETONEM";448000.00;2003
+01_stare_miasto.csv;dp_budzet_zl;BO.D1.19/26;"Renowacja Figury Matki Bożej";160000.00;1123
+01_stare_miasto.csv;dp_budzet_zl;BO.D1.21/26;"Przywróćmy dawny Park Jalu Kurka!";545000.00;1096
+01_stare_miasto.csv;dp_budzet_zl;BO.D1.11/26;"Sportowo na Placu Na Groblach - Otwieramy BOISKA w weekendy";52880.00;1091
+01_stare_miasto.csv;dp_budzet_zl;BO.D1.10/26;"Aktywny Senior darmowe zajęcia sportowe";20940.00;984
+01_stare_miasto.csv;dp_budzet_zl;BO.D1.7/26;"Strażacki UTV dla JRG1 - szybka pomoc medyczna nad Wisłą";290000.00;937
+01_stare_miasto.csv;dp_budzet_zl;BO.D1.12/26;"Aktywne wakacje";42700.00;131
+01_stare_miasto.csv;dp_budzet_zl;BO.D1.14/26;"Pasjonaci nauki";10800.00;106
+01_stare_miasto.csv;dp_budzet_zl;BO.D1.13/26;"Kreatywne wakacje";18400.00;85
+01_stare_miasto.csv;dp_punkty_grosze;BO.D1.4/26;"STARE MIASTO ZRYWA Z BETONEM";448000.00;2003
+01_stare_miasto.csv;dp_punkty_grosze;BO.D1.19/26;"Renowacja Figury Matki Bożej";160000.00;1123
+01_stare_miasto.csv;dp_punkty_grosze;BO.D1.21/26;"Przywróćmy dawny Park Jalu Kurka!";545000.00;1096
+01_stare_miasto.csv;dp_punkty_grosze;BO.D1.11/26;"Sportowo na Placu Na Groblach - Otwieramy BOISKA w weekendy";52880.00;1091
+01_stare_miasto.csv;dp_punkty_grosze;BO.D1.10/26;"Aktywny Senior darmowe zajęcia sportowe";20940.00;984
+01_stare_miasto.csv;dp_punkty_grosze;BO.D1.7/26;"Strażacki UTV dla JRG1 - szybka pomoc medyczna nad Wisłą";290000.00;937
+01_stare_miasto.csv;dp_punkty_grosze;BO.D1.12/26;"Aktywne wakacje";42700.00;131
+01_stare_miasto.csv;dp_punkty_grosze;BO.D1.14/26;"Pasjonaci nauki";10800.00;106
+01_stare_miasto.csv;dp_punkty_grosze;BO.D1.13/26;"Kreatywne wakacje";18400.00;85
+02_grzegorzki.csv;miasto;BO.D2.2/26;"Park Fabryczna DLA WAS - Nareszcie większy park!";796783.00;3774
+02_grzegorzki.csv;miasto;BO.D2.35/26;"150 dużych drzew i krzewów dla Dzielnicy II Grzegórzki";510000.00;2305
+02_grzegorzki.csv;miasto;BO.D2.23/26;"OŻYWMY BULWARY BIAŁUCHY!";185000.00;1368
+02_grzegorzki.csv;miasto;BO.D2.24/26;"Zrywamy beton pod Variete";400000.00;882
+02_grzegorzki.csv;miasto;BO.D2.29/26;"Wszystkie WIEWIÓRKI nasze są - etap II";50000.00;803
+02_grzegorzki.csv;miasto;BO.D2.16/26;"Gotowi do akcji - ratujemy życie, szkolimy mieszkańców";45000.00;419
+02_grzegorzki.csv;zachlanny;BO.D2.2/26;"Park Fabryczna DLA WAS - Nareszcie większy park!";796783.00;3774
+02_grzegorzki.csv;zachlanny;BO.D2.35/26;"150 dużych drzew i krzewów dla Dzielnicy II Grzegórzki";510000.00;2305
+02_grzegorzki.csv;zachlanny;BO.D2.23/26;"OŻYWMY BULWARY BIAŁUCHY!";185000.00;1368
+02_grzegorzki.csv;zachlanny;BO.D2.24/26;"Zrywamy beton pod Variete";400000.00;882
+02_grzegorzki.csv;zachlanny;BO.D2.29/26;"Wszystkie WIEWIÓRKI nasze są - etap II";50000.00;803
+02_grzegorzki.csv;zachlanny;BO.D2.16/26;"Gotowi do akcji - ratujemy życie, szkolimy mieszkańców";45000.00;419
+02_grzegorzki.csv;dp_budzet_zl;BO.D2.2/26;"Park Fabryczna DLA WAS - Nareszcie większy park!";796783.00;3774
+02_grzegorzki.csv;dp_budzet_zl;BO.D2.35/26;"150 dużych drzew i krzewów dla Dzielnicy II Grzegórzki";510000.00;2305
+02_grzegorzki.csv;dp_budzet_zl;BO.D2.23/26;"OŻYWMY BULWARY BIAŁUCHY!";185000.00;1368
+02_grzegorzki.csv;dp_budzet_zl;BO.D2.29/26;"Wszystkie WIEWIÓRKI nasze są - etap II";50000.00;803
+02_grzegorzki.csv;dp_budzet_zl;BO.D2.25/26;"Czytamy na Grzegórzkach";57500.00;595
+02_grzegorzki.csv;dp_budzet_zl;BO.D2.20/26;"Fajny skwer przy Chrobrego. Tylko za sto tysięcy złotych :)";100000.00;567
+02_grzegorzki.csv;dp_budzet_zl;BO.D2.21/26;"Krok w stronę zdrowia";167000.00;524
+02_grzegorzki.csv;dp_budzet_zl;BO.D2.16/26;"Gotowi do akcji - ratujemy życie, szkolimy mieszkańców";45000.00;419
+02_grzegorzki.csv;dp_budzet_zl;BO.D2.27/26;"Grzegórzecka ceramika dla mieszkańców";11000.00;343
+02_grzegorzki.csv;dp_budzet_zl;BO.D2.13/26;"Zajęcia biegowe dla mieszkańców dzielnicy II Grzegórzki";8200.00;188
+02_grzegorzki.csv;dp_budzet_zl;BO.D2.31/26;"Kurs miejskiej jazdy na rowerze - rowerem po Grzegórzkach!";6600.00;71
+02_grzegorzki.csv;dp_punkty_grosze;BO.D2.2/26;"Park Fabryczna DLA WAS - Nareszcie większy park!";796783.00;3774
+02_grzegorzki.csv;dp_punkty_grosze;BO.D2.35/26;"150 dużych drzew i krzewów dla Dzielnicy II Grzegórzki";510000.00;2305
+02_grzegorzki.csv;dp_punkty_grosze;BO.D2.23/26;"OŻYWMY BULWARY BIAŁUCHY!";185000.00;1368
+02_grzegorzki.csv;dp_punkty_grosze;BO.D2.29/26;"Wszystkie WIEWIÓRKI nasze są - etap II";50000.00;803
+02_grzegorzki.csv;dp_punkty_grosze;BO.D2.25/26;"Czytamy na Grzegórzkach";57500.00;595
+02_grzegorzki.csv;dp_punkty_grosze;BO.D2.20/26;"Fajny skwer przy Chrobrego. Tylko za sto tysięcy złotych :)";100000.00;567
+02_grzegorzki.csv;dp_punkty_grosze;BO.D2.21/26;"Krok w stronę zdrowia";167000.00;524
+02_grzegorzki.csv;dp_punkty_grosze;BO.D2.16/26;"Gotowi do akcji - ratujemy życie, szkolimy mieszkańców";45000.00;419
+02_grzegorzki.csv;dp_punkty_grosze;BO.D2.27/26;"Grzegórzecka ceramika dla mieszkańców";11000.00;343
+02_grzegorzki.csv;dp_punkty_grosze;BO.D2.13/26;"Zajęcia biegowe dla mieszkańców dzielnicy II Grzegórzki";8200.00;188
+02_grzegorzki.csv;dp_punkty_grosze;BO.D2.31/26;"Kurs miejskiej jazdy na rowerze - rowerem po Grzegórzkach!";6600.00;71
+03_pradnik_czerwony.csv;miasto;BO.D3.16/26;"Rzeczny Park nad Sudołem - etap";926000.00;2550
+03_pradnik_czerwony.csv;miasto;BO.D3.8/26;"Zielona i kwitnąca Olsza";220000.00;1625
+03_pradnik_czerwony.csv;miasto;BO.D3.10/26;"Zaczytany Prądnik. Nowości książkowe i ebooki w bibliotekach";160000.00;1349
+03_pradnik_czerwony.csv;miasto;BO.D3.9/26;"NA RATUNEK! Defibrylatory AED blisko nas";120000.00;1263
+03_pradnik_czerwony.csv;miasto;BO.D3.12/26;"Dron dla Jednostki Ratowniczo-Gaśniczej nr 7 w Krakowie";100000.00;1212
+03_pradnik_czerwony.csv;miasto;BO.D3.7/26;"50 dodatkowych koszy na śmieci";490000.00;964
+03_pradnik_czerwony.csv;miasto;BO.D3.37/26;"RATUNEK w trudnym terenie - zakup quada dla STRAŻAKÓW";200000.00;654
+03_pradnik_czerwony.csv;miasto;BO.D3.3/26;"Zrywamy z betonem, czyli zazieleńmy przystanek Promienistych";45000.00;612
+03_pradnik_czerwony.csv;miasto;BO.D3.14/26;"Naładuj akumulatory - aktywne zajęcia dla mieszkańców";26100.00;474
+03_pradnik_czerwony.csv;miasto;BO.D3.33/26;"Poznaj swoją Dzielnicę";7000.00;358
+03_pradnik_czerwony.csv;miasto;BO.D3.21/26;"Zajęcia biegowe dla mieszkańców dzielnicy 3 Prądnik Czerwony";8200.00;255
+03_pradnik_czerwony.csv;miasto;BO.D3.32/26;"Tańce w kręgu i liniowe dla wszystkich, integracja pokoleń";11500.00;170
+03_pradnik_czerwony.csv;zachlanny;BO.D3.16/26;"Rzeczny Park nad Sudołem - etap";926000.00;2550
+03_pradnik_czerwony.csv;zachlanny;BO.D3.8/26;"Zielona i kwitnąca Olsza";220000.00;1625
+03_pradnik_czerwony.csv;zachlanny;BO.D3.10/26;"Zaczytany Prądnik. Nowości książkowe i ebooki w bibliotekach";160000.00;1349
+03_pradnik_czerwony.csv;zachlanny;BO.D3.9/26;"NA RATUNEK! Defibrylatory AED blisko nas";120000.00;1263
+03_pradnik_czerwony.csv;zachlanny;BO.D3.12/26;"Dron dla Jednostki Ratowniczo-Gaśniczej nr 7 w Krakowie";100000.00;1212
+03_pradnik_czerwony.csv;zachlanny;BO.D3.7/26;"50 dodatkowych koszy na śmieci";490000.00;964
+03_pradnik_czerwony.csv;zachlanny;BO.D3.37/26;"RATUNEK w trudnym terenie - zakup quada dla STRAŻAKÓW";200000.00;654
+03_pradnik_czerwony.csv;zachlanny;BO.D3.3/26;"Zrywamy z betonem, czyli zazieleńmy przystanek Promienistych";45000.00;612
+03_pradnik_czerwony.csv;zachlanny;BO.D3.14/26;"Naładuj akumulatory - aktywne zajęcia dla mieszkańców";26100.00;474
+03_pradnik_czerwony.csv;zachlanny;BO.D3.33/26;"Poznaj swoją Dzielnicę";7000.00;358
+03_pradnik_czerwony.csv;zachlanny;BO.D3.21/26;"Zajęcia biegowe dla mieszkańców dzielnicy 3 Prądnik Czerwony";8200.00;255
+03_pradnik_czerwony.csv;zachlanny;BO.D3.32/26;"Tańce w kręgu i liniowe dla wszystkich, integracja pokoleń";11500.00;170
+03_pradnik_czerwony.csv;dp_budzet_zl;BO.D3.16/26;"Rzeczny Park nad Sudołem - etap";926000.00;2550
+03_pradnik_czerwony.csv;dp_budzet_zl;BO.D3.8/26;"Zielona i kwitnąca Olsza";220000.00;1625
+03_pradnik_czerwony.csv;dp_budzet_zl;BO.D3.10/26;"Zaczytany Prądnik. Nowości książkowe i ebooki w bibliotekach";160000.00;1349
+03_pradnik_czerwony.csv;dp_budzet_zl;BO.D3.9/26;"NA RATUNEK! Defibrylatory AED blisko nas";120000.00;1263
+03_pradnik_czerwony.csv;dp_budzet_zl;BO.D3.12/26;"Dron dla Jednostki Ratowniczo-Gaśniczej nr 7 w Krakowie";100000.00;1212
+03_pradnik_czerwony.csv;dp_budzet_zl;BO.D3.37/26;"RATUNEK w trudnym terenie - zakup quada dla STRAŻAKÓW";200000.00;654
+03_pradnik_czerwony.csv;dp_budzet_zl;BO.D3.3/26;"Zrywamy z betonem, czyli zazieleńmy przystanek Promienistych";45000.00;612
+03_pradnik_czerwony.csv;dp_budzet_zl;BO.D3.35/26;"Jaśniej i bezpieczniej na Olszy";130000.00;600
+03_pradnik_czerwony.csv;dp_budzet_zl;BO.D3.20/26;"Oświetlenie ulicy Marchołta";190000.00;483
+03_pradnik_czerwony.csv;dp_budzet_zl;BO.D3.14/26;"Naładuj akumulatory - aktywne zajęcia dla mieszkańców";26100.00;474
+03_pradnik_czerwony.csv;dp_budzet_zl;BO.D3.33/26;"Poznaj swoją Dzielnicę";7000.00;358
+03_pradnik_czerwony.csv;dp_budzet_zl;BO.D3.39/26;"Bezpieczna biblioteka";53000.00;280
+03_pradnik_czerwony.csv;dp_budzet_zl;BO.D3.21/26;"Zajęcia biegowe dla mieszkańców dzielnicy 3 Prądnik Czerwony";8200.00;255
+03_pradnik_czerwony.csv;dp_budzet_zl;BO.D3.11/26;"Pierwsza pomoc - tablice edukacyjne na terenie Dzielnicy III";100000.00;200
+03_pradnik_czerwony.csv;dp_budzet_zl;BO.D3.32/26;"Tańce w kręgu i liniowe dla wszystkich, integracja pokoleń";11500.00;170
+03_pradnik_czerwony.csv;dp_punkty_grosze;BO.D3.16/26;"Rzeczny Park nad Sudołem - etap";926000.00;2550
+03_pradnik_czerwony.csv;dp_punkty_grosze;BO.D3.8/26;"Zielona i kwitnąca Olsza";220000.00;1625
+03_pradnik_czerwony.csv;dp_punkty_grosze;BO.D3.10/26;"Zaczytany Prądnik. Nowości książkowe i ebooki w bibliotekach";160000.00;1349
+03_pradnik_czerwony.csv;dp_punkty_grosze;BO.D3.9/26;"NA RATUNEK! Defibrylatory AED blisko nas";120000.00;1263
+03_pradnik_czerwony.csv;dp_punkty_grosze;BO.D3.12/26;"Dron dla Jednostki Ratowniczo-Gaśniczej nr 7 w Krakowie";100000.00;1212
+03_pradnik_czerwony.csv;dp_punkty_grosze;BO.D3.37/26;"RATUNEK w trudnym terenie - zakup quada dla STRAŻAKÓW";200000.00;654
+03_pradnik_czerwony.csv;dp_punkty_grosze;BO.D3.3/26;"Zrywamy z betonem, czyli zazieleńmy przystanek Promienistych";45000.00;612
+03_pradnik_czerwony.csv;dp_punkty_grosze;BO.D3.35/26;"Jaśniej i bezpieczniej na Olszy";130000.00;600
+03_pradnik_czerwony.csv;dp_punkty_grosze;BO.D3.20/26;"Oświetlenie ulicy Marchołta";190000.00;483
+03_pradnik_czerwony.csv;dp_punkty_grosze;BO.D3.14/26;"Naładuj akumulatory - aktywne zajęcia dla mieszkańców";26100.00;474
+03_pradnik_czerwony.csv;dp_punkty_grosze;BO.D3.33/26;"Poznaj swoją Dzielnicę";7000.00;358
+03_pradnik_czerwony.csv;dp_punkty_grosze;BO.D3.39/26;"Bezpieczna biblioteka";53000.00;280
+03_pradnik_czerwony.csv;dp_punkty_grosze;BO.D3.21/26;"Zajęcia biegowe dla mieszkańców dzielnicy 3 Prądnik Czerwony";8200.00;255
+03_pradnik_czerwony.csv;dp_punkty_grosze;BO.D3.11/26;"Pierwsza pomoc - tablice edukacyjne na terenie Dzielnicy III";100000.00;200
+03_pradnik_czerwony.csv;dp_punkty_grosze;BO.D3.32/26;"Tańce w kręgu i liniowe dla wszystkich, integracja pokoleń";11500.00;170
+04_pradnik_bialy.csv;miasto;BO.D4.52/26;"W dobrym tonie: Bronowice i Tonie";593800.00;2989
+04_pradnik_bialy.csv;miasto;BO.D4.4/26;"Zielona droga na skróty - ul. Papierni Prądnickich";225000.00;1863
+04_pradnik_bialy.csv;miasto;BO.D4.30/26;"ZAZIELENIAMY PRĄDNIK";450000.00;1590
+04_pradnik_bialy.csv;miasto;BO.D4.15/26;"Zazieleniamy Górkę Narodową etap";150000.00;1473
+04_pradnik_bialy.csv;miasto;BO.D4.16/26;"Tor przeszkód Ninja + strefa sprawnościowa przy SP";354000.00;1181
+04_pradnik_bialy.csv;miasto;BO.D4.23/26;"Nowa zielona ul. Siewna";100000.00;1154
+04_pradnik_bialy.csv;miasto;BO.D4.32/26;"Zakup 10 defibrylatorów AED";155000.00;1049
+04_pradnik_bialy.csv;miasto;BO.D4.33/26;"Kino plenerowe na Prądniku Białym";100000.00;1006
+04_pradnik_bialy.csv;miasto;BO.D4.57/26;"Zazieleniamy trasę tramwajową na terenie Prądnika Białego";470000.00;994
+04_pradnik_bialy.csv;miasto;BO.D4.13/26;"Tenis dla każdego - kort w Parku Krowoderskim";300000.00;990
+04_pradnik_bialy.csv;miasto;BO.D4.27/26;"Nowa Ojcowska pełna nowych książek";25000.00;865
+04_pradnik_bialy.csv;miasto;BO.D4.26/26;"Rewitalizacja zaniedbanych skwerów i zieleńców - etap";27400.00;853
+04_pradnik_bialy.csv;miasto;BO.D4.51/26;"Aktywne Lato w Bronowicach Wielkich i Toniach";50000.00;757
+04_pradnik_bialy.csv;miasto;BO.D4.19/26;"Bądź bezpieczny razem ze strażakami z Prądnika Białego";49000.00;604
+04_pradnik_bialy.csv;zachlanny;BO.D4.52/26;"W dobrym tonie: Bronowice i Tonie";593800.00;2989
+04_pradnik_bialy.csv;zachlanny;BO.D4.4/26;"Zielona droga na skróty - ul. Papierni Prądnickich";225000.00;1863
+04_pradnik_bialy.csv;zachlanny;BO.D4.30/26;"ZAZIELENIAMY PRĄDNIK";450000.00;1590
+04_pradnik_bialy.csv;zachlanny;BO.D4.15/26;"Zazieleniamy Górkę Narodową etap";150000.00;1473
+04_pradnik_bialy.csv;zachlanny;BO.D4.16/26;"Tor przeszkód Ninja + strefa sprawnościowa przy SP";354000.00;1181
+04_pradnik_bialy.csv;zachlanny;BO.D4.23/26;"Nowa zielona ul. Siewna";100000.00;1154
+04_pradnik_bialy.csv;zachlanny;BO.D4.32/26;"Zakup 10 defibrylatorów AED";155000.00;1049
+04_pradnik_bialy.csv;zachlanny;BO.D4.33/26;"Kino plenerowe na Prądniku Białym";100000.00;1006
+04_pradnik_bialy.csv;zachlanny;BO.D4.57/26;"Zazieleniamy trasę tramwajową na terenie Prądnika Białego";470000.00;994
+04_pradnik_bialy.csv;zachlanny;BO.D4.13/26;"Tenis dla każdego - kort w Parku Krowoderskim";300000.00;990
+04_pradnik_bialy.csv;zachlanny;BO.D4.27/26;"Nowa Ojcowska pełna nowych książek";25000.00;865
+04_pradnik_bialy.csv;zachlanny;BO.D4.26/26;"Rewitalizacja zaniedbanych skwerów i zieleńców - etap";27400.00;853
+04_pradnik_bialy.csv;zachlanny;BO.D4.51/26;"Aktywne Lato w Bronowicach Wielkich i Toniach";50000.00;757
+04_pradnik_bialy.csv;zachlanny;BO.D4.19/26;"Bądź bezpieczny razem ze strażakami z Prądnika Białego";49000.00;604
+04_pradnik_bialy.csv;dp_budzet_zl;BO.D4.52/26;"W dobrym tonie: Bronowice i Tonie";593800.00;2989
+04_pradnik_bialy.csv;dp_budzet_zl;BO.D4.4/26;"Zielona droga na skróty - ul. Papierni Prądnickich";225000.00;1863
+04_pradnik_bialy.csv;dp_budzet_zl;BO.D4.30/26;"ZAZIELENIAMY PRĄDNIK";450000.00;1590
+04_pradnik_bialy.csv;dp_budzet_zl;BO.D4.15/26;"Zazieleniamy Górkę Narodową etap";150000.00;1473
+04_pradnik_bialy.csv;dp_budzet_zl;BO.D4.16/26;"Tor przeszkód Ninja + strefa sprawnościowa przy SP";354000.00;1181
+04_pradnik_bialy.csv;dp_budzet_zl;BO.D4.23/26;"Nowa zielona ul. Siewna";100000.00;1154
+04_pradnik_bialy.csv;dp_budzet_zl;BO.D4.32/26;"Zakup 10 defibrylatorów AED";155000.00;1049
+04_pradnik_bialy.csv;dp_budzet_zl;BO.D4.33/26;"Kino plenerowe na Prądniku Białym";100000.00;1006
+04_pradnik_bialy.csv;dp_budzet_zl;BO.D4.13/26;"Tenis dla każdego - kort w Parku Krowoderskim";300000.00;990
+04_pradnik_bialy.csv;dp_budzet_zl;BO.D4.27/26;"Nowa Ojcowska pełna nowych książek";25000.00;865
+04_pradnik_bialy.csv;dp_budzet_zl;BO.D4.26/26;"Rewitalizacja zaniedbanych skwerów i zieleńców - etap";27400.00;853
+04_pradnik_bialy.csv;dp_budzet_zl;BO.D4.51/26;"Aktywne Lato w Bronowicach Wielkich i Toniach";50000.00;757
+04_pradnik_bialy.csv;dp_budzet_zl;BO.D4.19/26;"Bądź bezpieczny razem ze strażakami z Prądnika Białego";49000.00;604
+04_pradnik_bialy.csv;dp_budzet_zl;BO.D4.37/26;"Kurtyny wodne w Parku Krowoderskim";100000.00;355
+04_pradnik_bialy.csv;dp_budzet_zl;BO.D4.53/26;"Lunetowe obserwatorium pod chmurką";85000.00;349
+04_pradnik_bialy.csv;dp_budzet_zl;BO.D4.44/26;"Przyrodnicze wędrówki Białuchą";53000.00;315
+04_pradnik_bialy.csv;dp_budzet_zl;BO.D4.7/26;"Zajęcia biegowe dla mieszkańców dzielnicy IV Prądnik Biały";8200.00;310
+04_pradnik_bialy.csv;dp_budzet_zl;BO.D4.58/26;"Uratujmy siostry brzozy";8800.00;302
+04_pradnik_bialy.csv;dp_budzet_zl;BO.D4.8/26;"Kurs na Azory. Nowe oblicze Filii nr";64000.00;264
+04_pradnik_bialy.csv;dp_budzet_zl;BO.D4.45/26;"Aktywne dzieci i młodzież na Prądniku Białym";24500.00;222
+04_pradnik_bialy.csv;dp_budzet_zl;BO.D4.20/26;"Nie dla czadu na Prądniku Białym";6000.00;198
+04_pradnik_bialy.csv;dp_budzet_zl;BO.D4.21/26;"Szolenie z obrony cywilnej od strażaków dla mieszkańców";8000.00;190
+04_pradnik_bialy.csv;dp_budzet_zl;BO.D4.9/26;"Słowiańska droga do ZDROWIA.Tradycyjna Gimnastyka dla Kobiet";26850.00;142
+04_pradnik_bialy.csv;dp_budzet_zl;BO.D4.55/26;"Czas na Seniora - warsztaty pełne energii";12000.00;140
+04_pradnik_bialy.csv;dp_budzet_zl;BO.D4.47/26;"Sportowe wakacje";24500.00;131
+04_pradnik_bialy.csv;dp_budzet_zl;BO.D4.46/26;"Ambitne dzieci";14800.00;120
+04_pradnik_bialy.csv;dp_budzet_zl;BO.D4.22/26;"Przygotownie do sytuacji kryzysowych";6000.00;115
+04_pradnik_bialy.csv;dp_budzet_zl;BO.D4.54/26;"Rolkowy zawrót głowy";5300.00;76
+04_pradnik_bialy.csv;dp_punkty_grosze;BO.D4.52/26;"W dobrym tonie: Bronowice i Tonie";593800.00;2989
+04_pradnik_bialy.csv;dp_punkty_grosze;BO.D4.4/26;"Zielona droga na skróty - ul. Papierni Prądnickich";225000.00;1863
+04_pradnik_bialy.csv;dp_punkty_grosze;BO.D4.30/26;"ZAZIELENIAMY PRĄDNIK";450000.00;1590
+04_pradnik_bialy.csv;dp_punkty_grosze;BO.D4.15/26;"Zazieleniamy Górkę Narodową etap";150000.00;1473
+04_pradnik_bialy.csv;dp_punkty_grosze;BO.D4.16/26;"Tor przeszkód Ninja + strefa sprawnościowa przy SP";354000.00;1181
+04_pradnik_bialy.csv;dp_punkty_grosze;BO.D4.23/26;"Nowa zielona ul. Siewna";100000.00;1154
+04_pradnik_bialy.csv;dp_punkty_grosze;BO.D4.32/26;"Zakup 10 defibrylatorów AED";155000.00;1049
+04_pradnik_bialy.csv;dp_punkty_grosze;BO.D4.33/26;"Kino plenerowe na Prądniku Białym";100000.00;1006
+04_pradnik_bialy.csv;dp_punkty_grosze;BO.D4.13/26;"Tenis dla każdego - kort w Parku Krowoderskim";300000.00;990
+04_pradnik_bialy.csv;dp_punkty_grosze;BO.D4.27/26;"Nowa Ojcowska pełna nowych książek";25000.00;865
+04_pradnik_bialy.csv;dp_punkty_grosze;BO.D4.26/26;"Rewitalizacja zaniedbanych skwerów i zieleńców - etap";27400.00;853
+04_pradnik_bialy.csv;dp_punkty_grosze;BO.D4.51/26;"Aktywne Lato w Bronowicach Wielkich i Toniach";50000.00;757
+04_pradnik_bialy.csv;dp_punkty_grosze;BO.D4.19/26;"Bądź bezpieczny razem ze strażakami z Prądnika Białego";49000.00;604
+04_pradnik_bialy.csv;dp_punkty_grosze;BO.D4.37/26;"Kurtyny wodne w Parku Krowoderskim";100000.00;355
+04_pradnik_bialy.csv;dp_punkty_grosze;BO.D4.53/26;"Lunetowe obserwatorium pod chmurką";85000.00;349
+04_pradnik_bialy.csv;dp_punkty_grosze;BO.D4.44/26;"Przyrodnicze wędrówki Białuchą";53000.00;315
+04_pradnik_bialy.csv;dp_punkty_grosze;BO.D4.7/26;"Zajęcia biegowe dla mieszkańców dzielnicy IV Prądnik Biały";8200.00;310
+04_pradnik_bialy.csv;dp_punkty_grosze;BO.D4.58/26;"Uratujmy siostry brzozy";8800.00;302
+04_pradnik_bialy.csv;dp_punkty_grosze;BO.D4.8/26;"Kurs na Azory. Nowe oblicze Filii nr";64000.00;264
+04_pradnik_bialy.csv;dp_punkty_grosze;BO.D4.45/26;"Aktywne dzieci i młodzież na Prądniku Białym";24500.00;222
+04_pradnik_bialy.csv;dp_punkty_grosze;BO.D4.20/26;"Nie dla czadu na Prądniku Białym";6000.00;198
+04_pradnik_bialy.csv;dp_punkty_grosze;BO.D4.21/26;"Szolenie z obrony cywilnej od strażaków dla mieszkańców";8000.00;190
+04_pradnik_bialy.csv;dp_punkty_grosze;BO.D4.9/26;"Słowiańska droga do ZDROWIA.Tradycyjna Gimnastyka dla Kobiet";26850.00;142
+04_pradnik_bialy.csv;dp_punkty_grosze;BO.D4.55/26;"Czas na Seniora - warsztaty pełne energii";12000.00;140
+04_pradnik_bialy.csv;dp_punkty_grosze;BO.D4.47/26;"Sportowe wakacje";24500.00;131
+04_pradnik_bialy.csv;dp_punkty_grosze;BO.D4.46/26;"Ambitne dzieci";14800.00;120
+04_pradnik_bialy.csv;dp_punkty_grosze;BO.D4.22/26;"Przygotownie do sytuacji kryzysowych";6000.00;115
+04_pradnik_bialy.csv;dp_punkty_grosze;BO.D4.54/26;"Rolkowy zawrót głowy";5300.00;76
+05_krowodrza.csv;miasto;BO.D5.24/26;"Uwolnić z więzów samotności i starości.";95000.00;1427
+05_krowodrza.csv;miasto;BO.D5.2/26;"POWIĘKSZMY MŁYNÓWKĘ KRÓLEWSKĄ";100000.00;1352
+05_krowodrza.csv;miasto;BO.D5.7/26;"KROWODRZA ZRYWA Z BETONEM";280000.00;1151
+05_krowodrza.csv;miasto;BO.D5.4/26;"STWÓRZMY OGRÓD LEŚNY W KROWODRZY";150000.00;959
+05_krowodrza.csv;miasto;BO.D5.14/26;"Zieleń przy Królewskiej - kontynuacja!";138000.00;911
+05_krowodrza.csv;miasto;BO.D5.23/26;"Krowodrza dla klimatu: bujnie się zieleni, woda pomaga ziemi";128000.00;734
+05_krowodrza.csv;miasto;BO.D5.38/26;"Busz przy Buszka";180000.00;688
+05_krowodrza.csv;miasto;BO.D5.17/26;"Przestrzeń Wspólna na Litewskiej";180000.00;686
+05_krowodrza.csv;miasto;BO.D5.8/26;"Zielone płuca Krowodrzy";160000.00;615
+05_krowodrza.csv;miasto;BO.D5.13/26;"Modernizacja placu zabaw w Parku Wincentego a Paulo";630000.00;482
+05_krowodrza.csv;miasto;BO.D5.36/26;"Metamorfoza stacji transformatorowej przy Kinie Mikro";14200.00;425
+05_krowodrza.csv;miasto;BO.D5.19/26;"Zielono na Litewskiej";10000.00;378
+05_krowodrza.csv;zachlanny;BO.D5.24/26;"Uwolnić z więzów samotności i starości.";95000.00;1427
+05_krowodrza.csv;zachlanny;BO.D5.2/26;"POWIĘKSZMY MŁYNÓWKĘ KRÓLEWSKĄ";100000.00;1352
+05_krowodrza.csv;zachlanny;BO.D5.7/26;"KROWODRZA ZRYWA Z BETONEM";280000.00;1151
+05_krowodrza.csv;zachlanny;BO.D5.4/26;"STWÓRZMY OGRÓD LEŚNY W KROWODRZY";150000.00;959
+05_krowodrza.csv;zachlanny;BO.D5.14/26;"Zieleń przy Królewskiej - kontynuacja!";138000.00;911
+05_krowodrza.csv;zachlanny;BO.D5.23/26;"Krowodrza dla klimatu: bujnie się zieleni, woda pomaga ziemi";128000.00;734
+05_krowodrza.csv;zachlanny;BO.D5.38/26;"Busz przy Buszka";180000.00;688
+05_krowodrza.csv;zachlanny;BO.D5.17/26;"Przestrzeń Wspólna na Litewskiej";180000.00;686
+05_krowodrza.csv;zachlanny;BO.D5.8/26;"Zielone płuca Krowodrzy";160000.00;615
+05_krowodrza.csv;zachlanny;BO.D5.13/26;"Modernizacja placu zabaw w Parku Wincentego a Paulo";630000.00;482
+05_krowodrza.csv;zachlanny;BO.D5.36/26;"Metamorfoza stacji transformatorowej przy Kinie Mikro";14200.00;425
+05_krowodrza.csv;zachlanny;BO.D5.19/26;"Zielono na Litewskiej";10000.00;378
+05_krowodrza.csv;dp_budzet_zl;BO.D5.24/26;"Uwolnić z więzów samotności i starości.";95000.00;1427
+05_krowodrza.csv;dp_budzet_zl;BO.D5.2/26;"POWIĘKSZMY MŁYNÓWKĘ KRÓLEWSKĄ";100000.00;1352
+05_krowodrza.csv;dp_budzet_zl;BO.D5.7/26;"KROWODRZA ZRYWA Z BETONEM";280000.00;1151
+05_krowodrza.csv;dp_budzet_zl;BO.D5.4/26;"STWÓRZMY OGRÓD LEŚNY W KROWODRZY";150000.00;959
+05_krowodrza.csv;dp_budzet_zl;BO.D5.14/26;"Zieleń przy Królewskiej - kontynuacja!";138000.00;911
+05_krowodrza.csv;dp_budzet_zl;BO.D5.23/26;"Krowodrza dla klimatu: bujnie się zieleni, woda pomaga ziemi";128000.00;734
+05_krowodrza.csv;dp_budzet_zl;BO.D5.38/26;"Busz przy Buszka";180000.00;688
+05_krowodrza.csv;dp_budzet_zl;BO.D5.17/26;"Przestrzeń Wspólna na Litewskiej";180000.00;686
+05_krowodrza.csv;dp_budzet_zl;BO.D5.8/26;"Zielone płuca Krowodrzy";160000.00;615
+05_krowodrza.csv;dp_budzet_zl;BO.D5.36/26;"Metamorfoza stacji transformatorowej przy Kinie Mikro";14200.00;425
+05_krowodrza.csv;dp_budzet_zl;BO.D5.19/26;"Zielono na Litewskiej";10000.00;378
+05_krowodrza.csv;dp_budzet_zl;BO.D5.20/26;"Zielony Zaułek - park kieszonkowy przy Chocimskiej";80000.00;325
+05_krowodrza.csv;dp_budzet_zl;BO.D5.29/26;"Przystanek: Nauka i Relaks";145000.00;244
+05_krowodrza.csv;dp_budzet_zl;BO.D5.16/26;"Lato na Młynówce";20000.00;237
+05_krowodrza.csv;dp_budzet_zl;BO.D5.22/26;"Gimnastyka dla osób w każdym wieku i o różnej kondycji";14150.00;236
+05_krowodrza.csv;dp_budzet_zl;BO.D5.10/26;"Bilety dla seniorów na wydarzenia kulturalne";25000.00;232
+05_krowodrza.csv;dp_budzet_zl;BO.D5.25/26;"Zatrzymaj krwotok - uratuj życie! Warsztaty dla mieszkańców";76720.00;139
+05_krowodrza.csv;dp_budzet_zl;BO.D5.30/26;"Bezpieczna Krowodrza zakup manekinów do nauki pomocy";21000.00;132
+05_krowodrza.csv;dp_punkty_grosze;BO.D5.24/26;"Uwolnić z więzów samotności i starości.";95000.00;1427
+05_krowodrza.csv;dp_punkty_grosze;BO.D5.2/26;"POWIĘKSZMY MŁYNÓWKĘ KRÓLEWSKĄ";100000.00;1352
+05_krowodrza.csv;dp_punkty_grosze;BO.D5.7/26;"KROWODRZA ZRYWA Z BETONEM";280000.00;1151
+05_krowodrza.csv;dp_punkty_grosze;BO.D5.4/26;"STWÓRZMY OGRÓD LEŚNY W KROWODRZY";150000.00;959
+05_krowodrza.csv;dp_punkty_grosze;BO.D5.14/26;"Zieleń przy Królewskiej - kontynuacja!";138000.00;911
+05_krowodrza.csv;dp_punkty_grosze;BO.D5.23/26;"Krowodrza dla klimatu: bujnie się zieleni, woda pomaga ziemi";128000.00;734
+05_krowodrza.csv;dp_punkty_grosze;BO.D5.38/26;"Busz przy Buszka";180000.00;688
+05_krowodrza.csv;dp_punkty_grosze;BO.D5.17/26;"Przestrzeń Wspólna na Litewskiej";180000.00;686
+05_krowodrza.csv;dp_punkty_grosze;BO.D5.8/26;"Zielone płuca Krowodrzy";160000.00;615
+05_krowodrza.csv;dp_punkty_grosze;BO.D5.36/26;"Metamorfoza stacji transformatorowej przy Kinie Mikro";14200.00;425
+05_krowodrza.csv;dp_punkty_grosze;BO.D5.19/26;"Zielono na Litewskiej";10000.00;378
+05_krowodrza.csv;dp_punkty_grosze;BO.D5.20/26;"Zielony Zaułek - park kieszonkowy przy Chocimskiej";80000.00;325
+05_krowodrza.csv;dp_punkty_grosze;BO.D5.29/26;"Przystanek: Nauka i Relaks";145000.00;244
+05_krowodrza.csv;dp_punkty_grosze;BO.D5.16/26;"Lato na Młynówce";20000.00;237
+05_krowodrza.csv;dp_punkty_grosze;BO.D5.22/26;"Gimnastyka dla osób w każdym wieku i o różnej kondycji";14150.00;236
+05_krowodrza.csv;dp_punkty_grosze;BO.D5.10/26;"Bilety dla seniorów na wydarzenia kulturalne";25000.00;232
+05_krowodrza.csv;dp_punkty_grosze;BO.D5.25/26;"Zatrzymaj krwotok - uratuj życie! Warsztaty dla mieszkańców";76720.00;139
+05_krowodrza.csv;dp_punkty_grosze;BO.D5.30/26;"Bezpieczna Krowodrza zakup manekinów do nauki pomocy";21000.00;132
+06_bronowice.csv;miasto;BO.D6.13/26;"ŁĄCZYMY BRONOWICKIE PARKI - WRACAMY";946000.00;2493
+06_bronowice.csv;miasto;BO.D6.25/26;"Dolina Rudawy dla pieszych i rowerzystów!";946433.00;2468
+06_bronowice.csv;miasto;BO.D6.35/26;"SKOCZNIA W SP93";100000.00;1152
+06_bronowice.csv;miasto;BO.D6.12/26;"Bezpieczne oświetlone osiedle Widok w Krakowie, dzielnica";160000.00;719
+06_bronowice.csv;miasto;BO.D6.3/26;"Bezpieczne przejścia dla pieszych";180000.00;712
+06_bronowice.csv;miasto;BO.D6.26/26;"Mycie schodów na pętli Bronowice Małe";20000.00;554
+06_bronowice.csv;zachlanny;BO.D6.13/26;"ŁĄCZYMY BRONOWICKIE PARKI - WRACAMY";946000.00;2493
+06_bronowice.csv;zachlanny;BO.D6.25/26;"Dolina Rudawy dla pieszych i rowerzystów!";946433.00;2468
+06_bronowice.csv;zachlanny;BO.D6.35/26;"SKOCZNIA W SP93";100000.00;1152
+06_bronowice.csv;zachlanny;BO.D6.12/26;"Bezpieczne oświetlone osiedle Widok w Krakowie, dzielnica";160000.00;719
+06_bronowice.csv;zachlanny;BO.D6.3/26;"Bezpieczne przejścia dla pieszych";180000.00;712
+06_bronowice.csv;zachlanny;BO.D6.26/26;"Mycie schodów na pętli Bronowice Małe";20000.00;554
+06_bronowice.csv;dp_budzet_zl;BO.D6.13/26;"ŁĄCZYMY BRONOWICKIE PARKI - WRACAMY";946000.00;2493
+06_bronowice.csv;dp_budzet_zl;BO.D6.35/26;"SKOCZNIA W SP93";100000.00;1152
+06_bronowice.csv;dp_budzet_zl;BO.D6.18/26;"Ogród Wiśniowy - Park Kieszonkowy";450000.00;1040
+06_bronowice.csv;dp_budzet_zl;BO.D6.12/26;"Bezpieczne oświetlone osiedle Widok w Krakowie, dzielnica";160000.00;719
+06_bronowice.csv;dp_budzet_zl;BO.D6.3/26;"Bezpieczne przejścia dla pieszych";180000.00;712
+06_bronowice.csv;dp_budzet_zl;BO.D6.17/26;"Strefa relaksu w parku Radzikowskiego";150000.00;608
+06_bronowice.csv;dp_budzet_zl;BO.D6.26/26;"Mycie schodów na pętli Bronowice Małe";20000.00;554
+06_bronowice.csv;dp_budzet_zl;BO.D6.30/26;"BUDOWLANKOWY CHILLOUT - szmaragdowa ulica";212000.00;481
+06_bronowice.csv;dp_budzet_zl;BO.D6.4/26;"Lektury dla bronowickich bibliotek";35000.00;373
+06_bronowice.csv;dp_budzet_zl;BO.D6.16/26;"Komiks, dotyk, wyobraźnia-nowa jakość bronowickich bibliotek";16000.00;271
+06_bronowice.csv;dp_budzet_zl;BO.D6.23/26;"Bezpieczny Dom mobilny symulator pożarów dla dzieci";65000.00;164
+06_bronowice.csv;dp_punkty_grosze;BO.D6.13/26;"ŁĄCZYMY BRONOWICKIE PARKI - WRACAMY";946000.00;2493
+06_bronowice.csv;dp_punkty_grosze;BO.D6.35/26;"SKOCZNIA W SP93";100000.00;1152
+06_bronowice.csv;dp_punkty_grosze;BO.D6.18/26;"Ogród Wiśniowy - Park Kieszonkowy";450000.00;1040
+06_bronowice.csv;dp_punkty_grosze;BO.D6.12/26;"Bezpieczne oświetlone osiedle Widok w Krakowie, dzielnica";160000.00;719
+06_bronowice.csv;dp_punkty_grosze;BO.D6.3/26;"Bezpieczne przejścia dla pieszych";180000.00;712
+06_bronowice.csv;dp_punkty_grosze;BO.D6.17/26;"Strefa relaksu w parku Radzikowskiego";150000.00;608
+06_bronowice.csv;dp_punkty_grosze;BO.D6.26/26;"Mycie schodów na pętli Bronowice Małe";20000.00;554
+06_bronowice.csv;dp_punkty_grosze;BO.D6.30/26;"BUDOWLANKOWY CHILLOUT - szmaragdowa ulica";212000.00;481
+06_bronowice.csv;dp_punkty_grosze;BO.D6.4/26;"Lektury dla bronowickich bibliotek";35000.00;373
+06_bronowice.csv;dp_punkty_grosze;BO.D6.16/26;"Komiks, dotyk, wyobraźnia-nowa jakość bronowickich bibliotek";16000.00;271
+06_bronowice.csv;dp_punkty_grosze;BO.D6.23/26;"Bezpieczny Dom mobilny symulator pożarów dla dzieci";65000.00;164
+07_zwierzyniec.csv;miasto;BO.D7.6/26;"Zielone Murawy na Zwierzyńcu-punkt widokowy na dolinę Wisły";960000.00;901
+07_zwierzyniec.csv;miasto;BO.D7.4/26;"Oświetlenie ścieżki rowerowej na ul. Mirowskiej";510000.00;791
+07_zwierzyniec.csv;miasto;BO.D7.29/26;"Ogród kieszonkowy dla mieszkańców Zwierzyńca przy SP31";250000.00;614
+07_zwierzyniec.csv;miasto;BO.D7.3/26;"Posadźmy drzewa przy stadionie Cracovii!";500000.00;606
+07_zwierzyniec.csv;miasto;BO.D7.31/26;"Bezpieczniej na przejściach przy Parku Decjusza";90000.00;546
+07_zwierzyniec.csv;miasto;BO.D7.7/26;"Wkręceni w czytanie - zakup książek do bibliotek";50000.00;406
+07_zwierzyniec.csv;miasto;BO.D7.17/26;"Zielona przestrzeń Senatorskiej";23000.00;305
+07_zwierzyniec.csv;miasto;BO.D7.33/26;"Odetchnij Lasem Wolskim";20000.00;119
+07_zwierzyniec.csv;zachlanny;BO.D7.6/26;"Zielone Murawy na Zwierzyńcu-punkt widokowy na dolinę Wisły";960000.00;901
+07_zwierzyniec.csv;zachlanny;BO.D7.4/26;"Oświetlenie ścieżki rowerowej na ul. Mirowskiej";510000.00;791
+07_zwierzyniec.csv;zachlanny;BO.D7.29/26;"Ogród kieszonkowy dla mieszkańców Zwierzyńca przy SP31";250000.00;614
+07_zwierzyniec.csv;zachlanny;BO.D7.3/26;"Posadźmy drzewa przy stadionie Cracovii!";500000.00;606
+07_zwierzyniec.csv;zachlanny;BO.D7.31/26;"Bezpieczniej na przejściach przy Parku Decjusza";90000.00;546
+07_zwierzyniec.csv;zachlanny;BO.D7.7/26;"Wkręceni w czytanie - zakup książek do bibliotek";50000.00;406
+07_zwierzyniec.csv;zachlanny;BO.D7.17/26;"Zielona przestrzeń Senatorskiej";23000.00;305
+07_zwierzyniec.csv;zachlanny;BO.D7.33/26;"Odetchnij Lasem Wolskim";20000.00;119
+07_zwierzyniec.csv;dp_budzet_zl;BO.D7.4/26;"Oświetlenie ścieżki rowerowej na ul. Mirowskiej";510000.00;791
+07_zwierzyniec.csv;dp_budzet_zl;BO.D7.29/26;"Ogród kieszonkowy dla mieszkańców Zwierzyńca przy SP31";250000.00;614
+07_zwierzyniec.csv;dp_budzet_zl;BO.D7.3/26;"Posadźmy drzewa przy stadionie Cracovii!";500000.00;606
+07_zwierzyniec.csv;dp_budzet_zl;BO.D7.11/26;"Nowe drzewa i krzewy w dzielnicy VII";300000.00;578
+07_zwierzyniec.csv;dp_budzet_zl;BO.D7.31/26;"Bezpieczniej na przejściach przy Parku Decjusza";90000.00;546
+07_zwierzyniec.csv;dp_budzet_zl;BO.D7.1/26;"Uratujmy stare drzewa przy Alei Wędrowników!";100000.00;520
+07_zwierzyniec.csv;dp_budzet_zl;BO.D7.28/26;"Zakątek przy Rudawie pod koronami drzew";100000.00;515
+07_zwierzyniec.csv;dp_budzet_zl;BO.D7.7/26;"Wkręceni w czytanie - zakup książek do bibliotek";50000.00;406
+07_zwierzyniec.csv;dp_budzet_zl;BO.D7.17/26;"Zielona przestrzeń Senatorskiej";23000.00;305
+07_zwierzyniec.csv;dp_budzet_zl;BO.D7.21/26;"Zakup pojazdu terenowego ATV 6x6 do działań ratowniczych";140000.00;280
+07_zwierzyniec.csv;dp_budzet_zl;BO.D7.36/26;"Zielona ul. Włóczków";23000.00;255
+07_zwierzyniec.csv;dp_budzet_zl;BO.D7.30/26;"GWIEZDNY EKRAN - letnie kino plenerowe na Błoniach";69600.00;228
+07_zwierzyniec.csv;dp_budzet_zl;BO.D7.20/26;"Zielona oaza na Skwerze Lajkonika - ekrany roślinne";100000.00;202
+07_zwierzyniec.csv;dp_budzet_zl;BO.D7.13/26;"Doświetlenie przejścia Królowej Jadwigi/Romera";45000.00;174
+07_zwierzyniec.csv;dp_budzet_zl;BO.D7.33/26;"Odetchnij Lasem Wolskim";20000.00;119
+07_zwierzyniec.csv;dp_budzet_zl;BO.D7.37/26;"Zatańczmy jak dawniej! Potańcówki w Pawilonie Okocimskim";28000.00;112
+07_zwierzyniec.csv;dp_budzet_zl;BO.D7.10/26;"Budowa chodnika przy placu zabaw i siłowni plenerowej";33000.00;97
+07_zwierzyniec.csv;dp_budzet_zl;BO.D7.14/26;"Warsztaty tworzenia świec sojowych dla mieszkańców Dzielnicy";14600.00;28
+07_zwierzyniec.csv;dp_punkty_grosze;BO.D7.4/26;"Oświetlenie ścieżki rowerowej na ul. Mirowskiej";510000.00;791
+07_zwierzyniec.csv;dp_punkty_grosze;BO.D7.29/26;"Ogród kieszonkowy dla mieszkańców Zwierzyńca przy SP31";250000.00;614
+07_zwierzyniec.csv;dp_punkty_grosze;BO.D7.3/26;"Posadźmy drzewa przy stadionie Cracovii!";500000.00;606
+07_zwierzyniec.csv;dp_punkty_grosze;BO.D7.11/26;"Nowe drzewa i krzewy w dzielnicy VII";300000.00;578
+07_zwierzyniec.csv;dp_punkty_grosze;BO.D7.31/26;"Bezpieczniej na przejściach przy Parku Decjusza";90000.00;546
+07_zwierzyniec.csv;dp_punkty_grosze;BO.D7.1/26;"Uratujmy stare drzewa przy Alei Wędrowników!";100000.00;520
+07_zwierzyniec.csv;dp_punkty_grosze;BO.D7.28/26;"Zakątek przy Rudawie pod koronami drzew";100000.00;515
+07_zwierzyniec.csv;dp_punkty_grosze;BO.D7.7/26;"Wkręceni w czytanie - zakup książek do bibliotek";50000.00;406
+07_zwierzyniec.csv;dp_punkty_grosze;BO.D7.17/26;"Zielona przestrzeń Senatorskiej";23000.00;305
+07_zwierzyniec.csv;dp_punkty_grosze;BO.D7.21/26;"Zakup pojazdu terenowego ATV 6x6 do działań ratowniczych";140000.00;280
+07_zwierzyniec.csv;dp_punkty_grosze;BO.D7.36/26;"Zielona ul. Włóczków";23000.00;255
+07_zwierzyniec.csv;dp_punkty_grosze;BO.D7.30/26;"GWIEZDNY EKRAN - letnie kino plenerowe na Błoniach";69600.00;228
+07_zwierzyniec.csv;dp_punkty_grosze;BO.D7.20/26;"Zielona oaza na Skwerze Lajkonika - ekrany roślinne";100000.00;202
+07_zwierzyniec.csv;dp_punkty_grosze;BO.D7.13/26;"Doświetlenie przejścia Królowej Jadwigi/Romera";45000.00;174
+07_zwierzyniec.csv;dp_punkty_grosze;BO.D7.33/26;"Odetchnij Lasem Wolskim";20000.00;119
+07_zwierzyniec.csv;dp_punkty_grosze;BO.D7.37/26;"Zatańczmy jak dawniej! Potańcówki w Pawilonie Okocimskim";28000.00;112
+07_zwierzyniec.csv;dp_punkty_grosze;BO.D7.10/26;"Budowa chodnika przy placu zabaw i siłowni plenerowej";33000.00;97
+07_zwierzyniec.csv;dp_punkty_grosze;BO.D7.14/26;"Warsztaty tworzenia świec sojowych dla mieszkańców Dzielnicy";14600.00;28
+08_debniki.csv;miasto;BO.D8.9/26;"ZAGOSPODAROWANIE TERENU PO CEMENTOWNI NA ZAKRZÓWKU - PLAC ZABAW I BOISKO";600000.00;2633
+08_debniki.csv;miasto;BO.D8.34/26;"REMONT BOISK SPORTOWYCH PRZY ZSP7 W SKOTNIKACH";1200000.00;2614
+08_debniki.csv;miasto;BO.D8.25/26;"Biblioteka w zasięgu ręki";379550.00;2121
+08_debniki.csv;miasto;BO.D8.23/26;"Zieleń wzdłuż Kapelanki, Zielińskiego i Nowaczyńskiego";100000.00;2084
+08_debniki.csv;miasto;BO.D8.26/26;"Zachowajmy drzewa i zieleń wokół koszar przy ul. Kapelanka";38000.00;1222
+08_debniki.csv;miasto;BO.D8.39/26;"Bezpieczeństwo to nie wybór, to konieczność!!!";187800.00;1178
+08_debniki.csv;miasto;BO.D8.21/26;"Ledowe Dębniki v2";300000.00;1125
+08_debniki.csv;miasto;BO.D8.30/26;"Bezpieczny Ratownik";150000.00;950
+08_debniki.csv;miasto;BO.D8.44/26;"Letnie Kino w Parku Dębnickim";96554.00;913
+08_debniki.csv;miasto;BO.D8.36/26;"Zagospodarowanie terenu przy Szkole Podstawowej nr";80700.00;602
+08_debniki.csv;miasto;BO.D8.42/26;"Rozświetlmy Skwer Dworski na os.Podwawelskim";80000.00;586
+08_debniki.csv;zachlanny;BO.D8.9/26;"ZAGOSPODAROWANIE TERENU PO CEMENTOWNI NA ZAKRZÓWKU - PLAC ZABAW I BOISKO";600000.00;2633
+08_debniki.csv;zachlanny;BO.D8.34/26;"REMONT BOISK SPORTOWYCH PRZY ZSP7 W SKOTNIKACH";1200000.00;2614
+08_debniki.csv;zachlanny;BO.D8.25/26;"Biblioteka w zasięgu ręki";379550.00;2121
+08_debniki.csv;zachlanny;BO.D8.23/26;"Zieleń wzdłuż Kapelanki, Zielińskiego i Nowaczyńskiego";100000.00;2084
+08_debniki.csv;zachlanny;BO.D8.26/26;"Zachowajmy drzewa i zieleń wokół koszar przy ul. Kapelanka";38000.00;1222
+08_debniki.csv;zachlanny;BO.D8.39/26;"Bezpieczeństwo to nie wybór, to konieczność!!!";187800.00;1178
+08_debniki.csv;zachlanny;BO.D8.21/26;"Ledowe Dębniki v2";300000.00;1125
+08_debniki.csv;zachlanny;BO.D8.30/26;"Bezpieczny Ratownik";150000.00;950
+08_debniki.csv;zachlanny;BO.D8.44/26;"Letnie Kino w Parku Dębnickim";96554.00;913
+08_debniki.csv;zachlanny;BO.D8.36/26;"Zagospodarowanie terenu przy Szkole Podstawowej nr";80700.00;602
+08_debniki.csv;zachlanny;BO.D8.42/26;"Rozświetlmy Skwer Dworski na os.Podwawelskim";80000.00;586
+08_debniki.csv;dp_budzet_zl;BO.D8.9/26;"ZAGOSPODAROWANIE TERENU PO CEMENTOWNI NA ZAKRZÓWKU - PLAC ZABAW I BOISKO";600000.00;2633
+08_debniki.csv;dp_budzet_zl;BO.D8.25/26;"Biblioteka w zasięgu ręki";379550.00;2121
+08_debniki.csv;dp_budzet_zl;BO.D8.23/26;"Zieleń wzdłuż Kapelanki, Zielińskiego i Nowaczyńskiego";100000.00;2084
+08_debniki.csv;dp_budzet_zl;BO.D8.26/26;"Zachowajmy drzewa i zieleń wokół koszar przy ul. Kapelanka";38000.00;1222
+08_debniki.csv;dp_budzet_zl;BO.D8.39/26;"Bezpieczeństwo to nie wybór, to konieczność!!!";187800.00;1178
+08_debniki.csv;dp_budzet_zl;BO.D8.21/26;"Ledowe Dębniki v2";300000.00;1125
+08_debniki.csv;dp_budzet_zl;BO.D8.30/26;"Bezpieczny Ratownik";150000.00;950
+08_debniki.csv;dp_budzet_zl;BO.D8.44/26;"Letnie Kino w Parku Dębnickim";96554.00;913
+08_debniki.csv;dp_budzet_zl;BO.D8.32/26;"Aktywny Ruczaj, Aktywne Skotniki.";176188.00;723
+08_debniki.csv;dp_budzet_zl;BO.D8.10/26;"ZIELONA ENKLAWA MIĘDZY BLOKAMI NA PYCHOWICKIEJ";300000.00;716
+08_debniki.csv;dp_budzet_zl;BO.D8.29/26;"Praska zieleń - drzewa, krzewy i złoto jesienią";200000.00;690
+08_debniki.csv;dp_budzet_zl;BO.D8.36/26;"Zagospodarowanie terenu przy Szkole Podstawowej nr";80700.00;602
+08_debniki.csv;dp_budzet_zl;BO.D8.42/26;"Rozświetlmy Skwer Dworski na os.Podwawelskim";80000.00;586
+08_debniki.csv;dp_budzet_zl;BO.D8.6/26;"Kącika seniora";29940.00;514
+08_debniki.csv;dp_budzet_zl;BO.D8.8/26;"Zajęcia biegowe dla mieszkańców dzielnicy VIII Dębniki";8200.00;406
+08_debniki.csv;dp_budzet_zl;BO.D8.40/26;"Bądźmy widoczni! Poprawa bezpieczeństwa pieszych ul. Praska";45000.00;403
+08_debniki.csv;dp_budzet_zl;BO.D8.33/26;"13. Festiwal Sportowy";35500.00;360
+08_debniki.csv;dp_budzet_zl;BO.D8.45/26;"Majsterkowanie dla dzieci z dzielnicy w SP";62600.00;311
+08_debniki.csv;dp_budzet_zl;BO.D8.27/26;"Ogródek sensoryczny";195000.00;267
+08_debniki.csv;dp_budzet_zl;BO.D8.18/26;"Świadomy ruch - edukacja ciała dzieci w wieku przedszkolnym";48300.00;220
+08_debniki.csv;dp_punkty_grosze;BO.D8.9/26;"ZAGOSPODAROWANIE TERENU PO CEMENTOWNI NA ZAKRZÓWKU - PLAC ZABAW I BOISKO";600000.00;2633
+08_debniki.csv;dp_punkty_grosze;BO.D8.25/26;"Biblioteka w zasięgu ręki";379550.00;2121
+08_debniki.csv;dp_punkty_grosze;BO.D8.23/26;"Zieleń wzdłuż Kapelanki, Zielińskiego i Nowaczyńskiego";100000.00;2084
+08_debniki.csv;dp_punkty_grosze;BO.D8.26/26;"Zachowajmy drzewa i zieleń wokół koszar przy ul. Kapelanka";38000.00;1222
+08_debniki.csv;dp_punkty_grosze;BO.D8.39/26;"Bezpieczeństwo to nie wybór, to konieczność!!!";187800.00;1178
+08_debniki.csv;dp_punkty_grosze;BO.D8.21/26;"Ledowe Dębniki v2";300000.00;1125
+08_debniki.csv;dp_punkty_grosze;BO.D8.30/26;"Bezpieczny Ratownik";150000.00;950
+08_debniki.csv;dp_punkty_grosze;BO.D8.44/26;"Letnie Kino w Parku Dębnickim";96554.00;913
+08_debniki.csv;dp_punkty_grosze;BO.D8.32/26;"Aktywny Ruczaj, Aktywne Skotniki.";176188.00;723
+08_debniki.csv;dp_punkty_grosze;BO.D8.10/26;"ZIELONA ENKLAWA MIĘDZY BLOKAMI NA PYCHOWICKIEJ";300000.00;716
+08_debniki.csv;dp_punkty_grosze;BO.D8.29/26;"Praska zieleń - drzewa, krzewy i złoto jesienią";200000.00;690
+08_debniki.csv;dp_punkty_grosze;BO.D8.36/26;"Zagospodarowanie terenu przy Szkole Podstawowej nr";80700.00;602
+08_debniki.csv;dp_punkty_grosze;BO.D8.42/26;"Rozświetlmy Skwer Dworski na os.Podwawelskim";80000.00;586
+08_debniki.csv;dp_punkty_grosze;BO.D8.6/26;"Kącika seniora";29940.00;514
+08_debniki.csv;dp_punkty_grosze;BO.D8.8/26;"Zajęcia biegowe dla mieszkańców dzielnicy VIII Dębniki";8200.00;406
+08_debniki.csv;dp_punkty_grosze;BO.D8.40/26;"Bądźmy widoczni! Poprawa bezpieczeństwa pieszych ul. Praska";45000.00;403
+08_debniki.csv;dp_punkty_grosze;BO.D8.33/26;"13. Festiwal Sportowy";35500.00;360
+08_debniki.csv;dp_punkty_grosze;BO.D8.45/26;"Majsterkowanie dla dzieci z dzielnicy w SP";62600.00;311
+08_debniki.csv;dp_punkty_grosze;BO.D8.27/26;"Ogródek sensoryczny";195000.00;267
+08_debniki.csv;dp_punkty_grosze;BO.D8.18/26;"Świadomy ruch - edukacja ciała dzieci w wieku przedszkolnym";48300.00;220
+09_lagiewniki_borek_falecki.csv;miasto;BO.D9.5/26;"Park Łagiewnicki: Naturalna bariera roślinna";100000.00;1571
+09_lagiewniki_borek_falecki.csv;miasto;BO.D9.2/26;"Siatka ochronna przy boisku w Parku w Łagiewnikach";70000.00;1498
+09_lagiewniki_borek_falecki.csv;miasto;BO.D9.12/26;"Posadźmy magnolie w Zakątku Magnoliowym w Łagiewnikach";110000.00;867
+09_lagiewniki_borek_falecki.csv;miasto;BO.D9.16/26;"Monitoring zanieczyszczen wpływajacych do rzeki Wilgi";300000.00;756
+09_lagiewniki_borek_falecki.csv;miasto;BO.D9.14/26;"Ławki - oddech dla mieszkańców nad rzeką Wilgą";35000.00;628
+09_lagiewniki_borek_falecki.csv;miasto;BO.D9.6/26;"Każda książka ma swój świat";80500.00;515
+09_lagiewniki_borek_falecki.csv;miasto;BO.D9.8/26;"ZABAWA z WODĄ na PLACU ZABAW-PARK SOLVAY";439999.00;482
+09_lagiewniki_borek_falecki.csv;miasto;BO.D9.7/26;"PLACE ZABAW - ul. Żywiecka Boczna i ul.Fredry - dopychacz bramki";9900.00;320
+09_lagiewniki_borek_falecki.csv;miasto;BO.D9.1/26;"Łagiewniki ratują życie - akcje krwiodawcze";10000.00;151
+09_lagiewniki_borek_falecki.csv;miasto;BO.D9.17/26;"Zajęcia biegowe dla mieszkańców dzielnicy IX";8200.00;150
+09_lagiewniki_borek_falecki.csv;zachlanny;BO.D9.5/26;"Park Łagiewnicki: Naturalna bariera roślinna";100000.00;1571
+09_lagiewniki_borek_falecki.csv;zachlanny;BO.D9.2/26;"Siatka ochronna przy boisku w Parku w Łagiewnikach";70000.00;1498
+09_lagiewniki_borek_falecki.csv;zachlanny;BO.D9.12/26;"Posadźmy magnolie w Zakątku Magnoliowym w Łagiewnikach";110000.00;867
+09_lagiewniki_borek_falecki.csv;zachlanny;BO.D9.16/26;"Monitoring zanieczyszczen wpływajacych do rzeki Wilgi";300000.00;756
+09_lagiewniki_borek_falecki.csv;zachlanny;BO.D9.14/26;"Ławki - oddech dla mieszkańców nad rzeką Wilgą";35000.00;628
+09_lagiewniki_borek_falecki.csv;zachlanny;BO.D9.6/26;"Każda książka ma swój świat";80500.00;515
+09_lagiewniki_borek_falecki.csv;zachlanny;BO.D9.8/26;"ZABAWA z WODĄ na PLACU ZABAW-PARK SOLVAY";439999.00;482
+09_lagiewniki_borek_falecki.csv;zachlanny;BO.D9.7/26;"PLACE ZABAW - ul. Żywiecka Boczna i ul.Fredry - dopychacz bramki";9900.00;320
+09_lagiewniki_borek_falecki.csv;zachlanny;BO.D9.1/26;"Łagiewniki ratują życie - akcje krwiodawcze";10000.00;151
+09_lagiewniki_borek_falecki.csv;zachlanny;BO.D9.17/26;"Zajęcia biegowe dla mieszkańców dzielnicy IX";8200.00;150
+09_lagiewniki_borek_falecki.csv;dp_budzet_zl;BO.D9.5/26;"Park Łagiewnicki: Naturalna bariera roślinna";100000.00;1571
+09_lagiewniki_borek_falecki.csv;dp_budzet_zl;BO.D9.2/26;"Siatka ochronna przy boisku w Parku w Łagiewnikach";70000.00;1498
+09_lagiewniki_borek_falecki.csv;dp_budzet_zl;BO.D9.12/26;"Posadźmy magnolie w Zakątku Magnoliowym w Łagiewnikach";110000.00;867
+09_lagiewniki_borek_falecki.csv;dp_budzet_zl;BO.D9.16/26;"Monitoring zanieczyszczen wpływajacych do rzeki Wilgi";300000.00;756
+09_lagiewniki_borek_falecki.csv;dp_budzet_zl;BO.D9.14/26;"Ławki - oddech dla mieszkańców nad rzeką Wilgą";35000.00;628
+09_lagiewniki_borek_falecki.csv;dp_budzet_zl;BO.D9.6/26;"Każda książka ma swój świat";80500.00;515
+09_lagiewniki_borek_falecki.csv;dp_budzet_zl;BO.D9.8/26;"ZABAWA z WODĄ na PLACU ZABAW-PARK SOLVAY";439999.00;482
+09_lagiewniki_borek_falecki.csv;dp_budzet_zl;BO.D9.7/26;"PLACE ZABAW - ul. Żywiecka Boczna i ul.Fredry - dopychacz bramki";9900.00;320
+09_lagiewniki_borek_falecki.csv;dp_budzet_zl;BO.D9.1/26;"Łagiewniki ratują życie - akcje krwiodawcze";10000.00;151
+09_lagiewniki_borek_falecki.csv;dp_budzet_zl;BO.D9.17/26;"Zajęcia biegowe dla mieszkańców dzielnicy IX";8200.00;150
+09_lagiewniki_borek_falecki.csv;dp_punkty_grosze;BO.D9.5/26;"Park Łagiewnicki: Naturalna bariera roślinna";100000.00;1571
+09_lagiewniki_borek_falecki.csv;dp_punkty_grosze;BO.D9.2/26;"Siatka ochronna przy boisku w Parku w Łagiewnikach";70000.00;1498
+09_lagiewniki_borek_falecki.csv;dp_punkty_grosze;BO.D9.12/26;"Posadźmy magnolie w Zakątku Magnoliowym w Łagiewnikach";110000.00;867
+09_lagiewniki_borek_falecki.csv;dp_punkty_grosze;BO.D9.16/26;"Monitoring zanieczyszczen wpływajacych do rzeki Wilgi";300000.00;756
+09_lagiewniki_borek_falecki.csv;dp_punkty_grosze;BO.D9.14/26;"Ławki - oddech dla mieszkańców nad rzeką Wilgą";35000.00;628
+09_lagiewniki_borek_falecki.csv;dp_punkty_grosze;BO.D9.6/26;"Każda książka ma swój świat";80500.00;515
+09_lagiewniki_borek_falecki.csv;dp_punkty_grosze;BO.D9.8/26;"ZABAWA z WODĄ na PLACU ZABAW-PARK SOLVAY";439999.00;482
+09_lagiewniki_borek_falecki.csv;dp_punkty_grosze;BO.D9.7/26;"PLACE ZABAW - ul. Żywiecka Boczna i ul.Fredry - dopychacz bramki";9900.00;320
+09_lagiewniki_borek_falecki.csv;dp_punkty_grosze;BO.D9.1/26;"Łagiewniki ratują życie - akcje krwiodawcze";10000.00;151
+09_lagiewniki_borek_falecki.csv;dp_punkty_grosze;BO.D9.17/26;"Zajęcia biegowe dla mieszkańców dzielnicy IX";8200.00;150
+10_swoszowice.csv;miasto;BO.D10.13/26;"Kozia Górka piknikowo-saneczkowa";120000.00;829
+10_swoszowice.csv;miasto;BO.D10.5/26;"Dodatkowe partole policji na terenie Dzielnicy X";28000.00;770
+10_swoszowice.csv;miasto;BO.D10.16/26;"Biblioteki po sąsiedzku - nasze miejsca spotkań";101900.00;766
+10_swoszowice.csv;miasto;BO.D10.1/26;"Siłownia pod chmurką przy ul. Dębskiego";130000.00;653
+10_swoszowice.csv;miasto;BO.D10.19/26;"Bezpłatne zajęcia TANIEC TOWARZYSKI, FITNESS, JOGA I PING-PO";172000.00;599
+10_swoszowice.csv;miasto;BO.D10.18/26;"Miasteczko rowerowe SP";316200.00;554
+10_swoszowice.csv;miasto;BO.D10.7/26;"Aleja drzew kwitnącej wiśni na placu zabaw przy Opatkowiance";60000.00;495
+10_swoszowice.csv;miasto;BO.D10.6/26;"Plac zabaw w Przedszkolu Samorządowym nr 145 ul.Poronińska";550000.00;469
+10_swoszowice.csv;miasto;BO.D10.9/26;"Smoczy szlak w Swoszowicach";85000.00;465
+10_swoszowice.csv;miasto;BO.D10.12/26;"Zajęcia biegowe dla mieszkańców dzielnicy X Swoszowice";8200.00;284
+10_swoszowice.csv;miasto;BO.D10.15/26;"Kontener szatniowy Orlik Kliny";350000.00;278
+10_swoszowice.csv;miasto;BO.D10.10/26;"Kącika seniora";30440.00;170
+10_swoszowice.csv;miasto;BO.D10.2/26;"Bilety na wydarzenia kulturalne dla Seniorów Dz. X";10000.00;144
+10_swoszowice.csv;miasto;BO.D10.3/26;"Potańcówka plenerowa dla integracji mieszkańców Dzielnicy X";20000.00;110
+10_swoszowice.csv;miasto;BO.D10.21/26;"Koncert Stabat Mater- arcydzieła muzyki klasycznej";15500.00;63
+10_swoszowice.csv;zachlanny;BO.D10.13/26;"Kozia Górka piknikowo-saneczkowa";120000.00;829
+10_swoszowice.csv;zachlanny;BO.D10.5/26;"Dodatkowe partole policji na terenie Dzielnicy X";28000.00;770
+10_swoszowice.csv;zachlanny;BO.D10.16/26;"Biblioteki po sąsiedzku - nasze miejsca spotkań";101900.00;766
+10_swoszowice.csv;zachlanny;BO.D10.1/26;"Siłownia pod chmurką przy ul. Dębskiego";130000.00;653
+10_swoszowice.csv;zachlanny;BO.D10.19/26;"Bezpłatne zajęcia TANIEC TOWARZYSKI, FITNESS, JOGA I PING-PO";172000.00;599
+10_swoszowice.csv;zachlanny;BO.D10.18/26;"Miasteczko rowerowe SP";316200.00;554
+10_swoszowice.csv;zachlanny;BO.D10.7/26;"Aleja drzew kwitnącej wiśni na placu zabaw przy Opatkowiance";60000.00;495
+10_swoszowice.csv;zachlanny;BO.D10.6/26;"Plac zabaw w Przedszkolu Samorządowym nr 145 ul.Poronińska";550000.00;469
+10_swoszowice.csv;zachlanny;BO.D10.9/26;"Smoczy szlak w Swoszowicach";85000.00;465
+10_swoszowice.csv;zachlanny;BO.D10.12/26;"Zajęcia biegowe dla mieszkańców dzielnicy X Swoszowice";8200.00;284
+10_swoszowice.csv;zachlanny;BO.D10.15/26;"Kontener szatniowy Orlik Kliny";350000.00;278
+10_swoszowice.csv;zachlanny;BO.D10.10/26;"Kącika seniora";30440.00;170
+10_swoszowice.csv;zachlanny;BO.D10.2/26;"Bilety na wydarzenia kulturalne dla Seniorów Dz. X";10000.00;144
+10_swoszowice.csv;zachlanny;BO.D10.3/26;"Potańcówka plenerowa dla integracji mieszkańców Dzielnicy X";20000.00;110
+10_swoszowice.csv;zachlanny;BO.D10.21/26;"Koncert Stabat Mater- arcydzieła muzyki klasycznej";15500.00;63
+10_swoszowice.csv;dp_budzet_zl;BO.D10.13/26;"Kozia Górka piknikowo-saneczkowa";120000.00;829
+10_swoszowice.csv;dp_budzet_zl;BO.D10.5/26;"Dodatkowe partole policji na terenie Dzielnicy X";28000.00;770
+10_swoszowice.csv;dp_budzet_zl;BO.D10.16/26;"Biblioteki po sąsiedzku - nasze miejsca spotkań";101900.00;766
+10_swoszowice.csv;dp_budzet_zl;BO.D10.1/26;"Siłownia pod chmurką przy ul. Dębskiego";130000.00;653
+10_swoszowice.csv;dp_budzet_zl;BO.D10.19/26;"Bezpłatne zajęcia TANIEC TOWARZYSKI, FITNESS, JOGA I PING-PO";172000.00;599
+10_swoszowice.csv;dp_budzet_zl;BO.D10.18/26;"Miasteczko rowerowe SP";316200.00;554
+10_swoszowice.csv;dp_budzet_zl;BO.D10.7/26;"Aleja drzew kwitnącej wiśni na placu zabaw przy Opatkowiance";60000.00;495
+10_swoszowice.csv;dp_budzet_zl;BO.D10.6/26;"Plac zabaw w Przedszkolu Samorządowym nr 145 ul.Poronińska";550000.00;469
+10_swoszowice.csv;dp_budzet_zl;BO.D10.9/26;"Smoczy szlak w Swoszowicach";85000.00;465
+10_swoszowice.csv;dp_budzet_zl;BO.D10.12/26;"Zajęcia biegowe dla mieszkańców dzielnicy X Swoszowice";8200.00;284
+10_swoszowice.csv;dp_budzet_zl;BO.D10.15/26;"Kontener szatniowy Orlik Kliny";350000.00;278
+10_swoszowice.csv;dp_budzet_zl;BO.D10.10/26;"Kącika seniora";30440.00;170
+10_swoszowice.csv;dp_budzet_zl;BO.D10.2/26;"Bilety na wydarzenia kulturalne dla Seniorów Dz. X";10000.00;144
+10_swoszowice.csv;dp_budzet_zl;BO.D10.3/26;"Potańcówka plenerowa dla integracji mieszkańców Dzielnicy X";20000.00;110
+10_swoszowice.csv;dp_budzet_zl;BO.D10.21/26;"Koncert Stabat Mater- arcydzieła muzyki klasycznej";15500.00;63
+10_swoszowice.csv;dp_punkty_grosze;BO.D10.13/26;"Kozia Górka piknikowo-saneczkowa";120000.00;829
+10_swoszowice.csv;dp_punkty_grosze;BO.D10.5/26;"Dodatkowe partole policji na terenie Dzielnicy X";28000.00;770
+10_swoszowice.csv;dp_punkty_grosze;BO.D10.16/26;"Biblioteki po sąsiedzku - nasze miejsca spotkań";101900.00;766
+10_swoszowice.csv;dp_punkty_grosze;BO.D10.1/26;"Siłownia pod chmurką przy ul. Dębskiego";130000.00;653
+10_swoszowice.csv;dp_punkty_grosze;BO.D10.19/26;"Bezpłatne zajęcia TANIEC TOWARZYSKI, FITNESS, JOGA I PING-PO";172000.00;599
+10_swoszowice.csv;dp_punkty_grosze;BO.D10.18/26;"Miasteczko rowerowe SP";316200.00;554
+10_swoszowice.csv;dp_punkty_grosze;BO.D10.7/26;"Aleja drzew kwitnącej wiśni na placu zabaw przy Opatkowiance";60000.00;495
+10_swoszowice.csv;dp_punkty_grosze;BO.D10.6/26;"Plac zabaw w Przedszkolu Samorządowym nr 145 ul.Poronińska";550000.00;469
+10_swoszowice.csv;dp_punkty_grosze;BO.D10.9/26;"Smoczy szlak w Swoszowicach";85000.00;465
+10_swoszowice.csv;dp_punkty_grosze;BO.D10.12/26;"Zajęcia biegowe dla mieszkańców dzielnicy X Swoszowice";8200.00;284
+10_swoszowice.csv;dp_punkty_grosze;BO.D10.15/26;"Kontener szatniowy Orlik Kliny";350000.00;278
+10_swoszowice.csv;dp_punkty_grosze;BO.D10.10/26;"Kącika seniora";30440.00;170
+10_swoszowice.csv;dp_punkty_grosze;BO.D10.2/26;"Bilety na wydarzenia kulturalne dla Seniorów Dz. X";10000.00;144
+10_swoszowice.csv;dp_punkty_grosze;BO.D10.3/26;"Potańcówka plenerowa dla integracji mieszkańców Dzielnicy X";20000.00;110
+10_swoszowice.csv;dp_punkty_grosze;BO.D10.21/26;"Koncert Stabat Mater- arcydzieła muzyki klasycznej";15500.00;63
+11_podgorze_duchackie.csv;miasto;BO.D11.6/26;"Drwinka - zróbmy Park i poznajmy go lepiej";600000.00;1877
+11_podgorze_duchackie.csv;miasto;BO.D11.29/26;"Piaszczański Park Sąsiedzki";889140.00;1792
+11_podgorze_duchackie.csv;miasto;BO.D11.2/26;"Alejka rolkowa i gry podwórkowe w Parku Kurdwanów";218000.00;1121
+11_podgorze_duchackie.csv;miasto;BO.D11.14/26;"Ratujemy, pomagamy, szkolimy: sprzęt dla strażaków z JRG";50000.00;1065
+11_podgorze_duchackie.csv;miasto;BO.D11.40/26;"Wiata rowerowa i ścieżka piesza przy Szkole Podstawowej";230000.00;1053
+11_podgorze_duchackie.csv;miasto;BO.D11.26/26;"Bezpieczne Serce Kurdwanowa - Defibrylator AED w parku.";40000.00;1026
+11_podgorze_duchackie.csv;miasto;BO.D11.5/26;"Biblioteka - Piaski Nowe";100500.00;987
+11_podgorze_duchackie.csv;miasto;BO.D11.28/26;"Zakup strojów oraz obuwia ludowego dla Zespołu Krakowiak";28000.00;556
+11_podgorze_duchackie.csv;miasto;BO.D11.11/26;"Zielona Czytelnia Sąsiedzka w Parku Duchackim";32000.00;551
+11_podgorze_duchackie.csv;miasto;BO.D11.43/26;"Majsterkowanie dla dzieci z dzielnicy w SP";34200.00;340
+11_podgorze_duchackie.csv;zachlanny;BO.D11.6/26;"Drwinka - zróbmy Park i poznajmy go lepiej";600000.00;1877
+11_podgorze_duchackie.csv;zachlanny;BO.D11.29/26;"Piaszczański Park Sąsiedzki";889140.00;1792
+11_podgorze_duchackie.csv;zachlanny;BO.D11.2/26;"Alejka rolkowa i gry podwórkowe w Parku Kurdwanów";218000.00;1121
+11_podgorze_duchackie.csv;zachlanny;BO.D11.14/26;"Ratujemy, pomagamy, szkolimy: sprzęt dla strażaków z JRG";50000.00;1065
+11_podgorze_duchackie.csv;zachlanny;BO.D11.40/26;"Wiata rowerowa i ścieżka piesza przy Szkole Podstawowej";230000.00;1053
+11_podgorze_duchackie.csv;zachlanny;BO.D11.26/26;"Bezpieczne Serce Kurdwanowa - Defibrylator AED w parku.";40000.00;1026
+11_podgorze_duchackie.csv;zachlanny;BO.D11.5/26;"Biblioteka - Piaski Nowe";100500.00;987
+11_podgorze_duchackie.csv;zachlanny;BO.D11.28/26;"Zakup strojów oraz obuwia ludowego dla Zespołu Krakowiak";28000.00;556
+11_podgorze_duchackie.csv;zachlanny;BO.D11.11/26;"Zielona Czytelnia Sąsiedzka w Parku Duchackim";32000.00;551
+11_podgorze_duchackie.csv;zachlanny;BO.D11.43/26;"Majsterkowanie dla dzieci z dzielnicy w SP";34200.00;340
+11_podgorze_duchackie.csv;dp_budzet_zl;BO.D11.6/26;"Drwinka - zróbmy Park i poznajmy go lepiej";600000.00;1877
+11_podgorze_duchackie.csv;dp_budzet_zl;BO.D11.2/26;"Alejka rolkowa i gry podwórkowe w Parku Kurdwanów";218000.00;1121
+11_podgorze_duchackie.csv;dp_budzet_zl;BO.D11.14/26;"Ratujemy, pomagamy, szkolimy: sprzęt dla strażaków z JRG";50000.00;1065
+11_podgorze_duchackie.csv;dp_budzet_zl;BO.D11.40/26;"Wiata rowerowa i ścieżka piesza przy Szkole Podstawowej";230000.00;1053
+11_podgorze_duchackie.csv;dp_budzet_zl;BO.D11.26/26;"Bezpieczne Serce Kurdwanowa - Defibrylator AED w parku.";40000.00;1026
+11_podgorze_duchackie.csv;dp_budzet_zl;BO.D11.5/26;"Biblioteka - Piaski Nowe";100500.00;987
+11_podgorze_duchackie.csv;dp_budzet_zl;BO.D11.41/26;"SP55 - rowerowa szkoła";220000.00;955
+11_podgorze_duchackie.csv;dp_budzet_zl;BO.D11.17/26;"Jaśniej na ul.Wysłouchów.";107500.00;931
+11_podgorze_duchackie.csv;dp_budzet_zl;BO.D11.19/26;"BIBLIOTEKA DLA CIEBIE książki, e-kody i spotkania autorskie";108000.00;926
+11_podgorze_duchackie.csv;dp_budzet_zl;BO.D11.39/26;"Efekt WOW - bezpieczna komunikacja.";240000.00;725
+11_podgorze_duchackie.csv;dp_budzet_zl;BO.D11.28/26;"Zakup strojów oraz obuwia ludowego dla Zespołu Krakowiak";28000.00;556
+11_podgorze_duchackie.csv;dp_budzet_zl;BO.D11.11/26;"Zielona Czytelnia Sąsiedzka w Parku Duchackim";32000.00;551
+11_podgorze_duchackie.csv;dp_budzet_zl;BO.D11.20/26;"Przejście przez Bojki nie daj się zabić i bądź widoczny!";50000.00;456
+11_podgorze_duchackie.csv;dp_budzet_zl;BO.D11.43/26;"Majsterkowanie dla dzieci z dzielnicy w SP";34200.00;340
+11_podgorze_duchackie.csv;dp_budzet_zl;BO.D11.9/26;"Kącika seniora";30700.00;300
+11_podgorze_duchackie.csv;dp_budzet_zl;BO.D11.30/26;"Zajęcia biegowe dla mieszkańców Dzielnicy XI";8200.00;296
+11_podgorze_duchackie.csv;dp_budzet_zl;BO.D11.21/26;"TUS dla dzieciaków z Piasków Nowych i okolic";30000.00;261
+11_podgorze_duchackie.csv;dp_budzet_zl;BO.D11.44/26;"Daj się porwać tanecznym krokom! - zajęcia taneczne";25220.00;233
+11_podgorze_duchackie.csv;dp_budzet_zl;BO.D11.23/26;"Kurdwanowska Biblioteczka - Weź, Przeczytaj, Podaj Dalej!";31000.00;174
+11_podgorze_duchackie.csv;dp_punkty_grosze;BO.D11.6/26;"Drwinka - zróbmy Park i poznajmy go lepiej";600000.00;1877
+11_podgorze_duchackie.csv;dp_punkty_grosze;BO.D11.2/26;"Alejka rolkowa i gry podwórkowe w Parku Kurdwanów";218000.00;1121
+11_podgorze_duchackie.csv;dp_punkty_grosze;BO.D11.14/26;"Ratujemy, pomagamy, szkolimy: sprzęt dla strażaków z JRG";50000.00;1065
+11_podgorze_duchackie.csv;dp_punkty_grosze;BO.D11.40/26;"Wiata rowerowa i ścieżka piesza przy Szkole Podstawowej";230000.00;1053
+11_podgorze_duchackie.csv;dp_punkty_grosze;BO.D11.26/26;"Bezpieczne Serce Kurdwanowa - Defibrylator AED w parku.";40000.00;1026
+11_podgorze_duchackie.csv;dp_punkty_grosze;BO.D11.5/26;"Biblioteka - Piaski Nowe";100500.00;987
+11_podgorze_duchackie.csv;dp_punkty_grosze;BO.D11.41/26;"SP55 - rowerowa szkoła";220000.00;955
+11_podgorze_duchackie.csv;dp_punkty_grosze;BO.D11.17/26;"Jaśniej na ul.Wysłouchów.";107500.00;931
+11_podgorze_duchackie.csv;dp_punkty_grosze;BO.D11.19/26;"BIBLIOTEKA DLA CIEBIE książki, e-kody i spotkania autorskie";108000.00;926
+11_podgorze_duchackie.csv;dp_punkty_grosze;BO.D11.39/26;"Efekt WOW - bezpieczna komunikacja.";240000.00;725
+11_podgorze_duchackie.csv;dp_punkty_grosze;BO.D11.28/26;"Zakup strojów oraz obuwia ludowego dla Zespołu Krakowiak";28000.00;556
+11_podgorze_duchackie.csv;dp_punkty_grosze;BO.D11.11/26;"Zielona Czytelnia Sąsiedzka w Parku Duchackim";32000.00;551
+11_podgorze_duchackie.csv;dp_punkty_grosze;BO.D11.20/26;"Przejście przez Bojki nie daj się zabić i bądź widoczny!";50000.00;456
+11_podgorze_duchackie.csv;dp_punkty_grosze;BO.D11.43/26;"Majsterkowanie dla dzieci z dzielnicy w SP";34200.00;340
+11_podgorze_duchackie.csv;dp_punkty_grosze;BO.D11.9/26;"Kącika seniora";30700.00;300
+11_podgorze_duchackie.csv;dp_punkty_grosze;BO.D11.30/26;"Zajęcia biegowe dla mieszkańców Dzielnicy XI";8200.00;296
+11_podgorze_duchackie.csv;dp_punkty_grosze;BO.D11.21/26;"TUS dla dzieciaków z Piasków Nowych i okolic";30000.00;261
+11_podgorze_duchackie.csv;dp_punkty_grosze;BO.D11.44/26;"Daj się porwać tanecznym krokom! - zajęcia taneczne";25220.00;233
+11_podgorze_duchackie.csv;dp_punkty_grosze;BO.D11.23/26;"Kurdwanowska Biblioteczka - Weź, Przeczytaj, Podaj Dalej!";31000.00;174
+12_biezanow_prokocim.csv;miasto;BO.D12.19/26;"Zdrowszy i piękniejszy Park Złocień dla wszystkich";450000.00;2750
+12_biezanow_prokocim.csv;miasto;BO.D12.32/26;"Park linowy w Parku Aleksandry";1050000.00;2000
+12_biezanow_prokocim.csv;miasto;BO.D12.13/26;"Nowoczesny pojazd do walki z powodzią dla strażaków z JRG";180000.00;1770
+12_biezanow_prokocim.csv;miasto;BO.D12.7/26;"DOŚWIETLENIE NIEBEZPIECZNEGO PRZEJŚCIA NA UL. TELIGI";51000.00;1759
+12_biezanow_prokocim.csv;miasto;BO.D12.22/26;"Muzyka Mistrzów w Sanktuarium Najświętszej Rodziny";209997.00;1575
+12_biezanow_prokocim.csv;miasto;BO.D12.9/26;"ZIELONY POCHŁANIACZ PYŁÓW I ZANIECZYSZCZEŃ W DZIELNICY XII";59000.00;1472
+12_biezanow_prokocim.csv;miasto;BO.D12.30/26;"Szkoła Podstawowa nr 20 na SPORTOWO";320000.00;1251
+12_biezanow_prokocim.csv;miasto;BO.D12.39/26;"Bezpieczna Dwunastka: Lokalne centrum wsparcia kryzysowego";96435.00;1134
+12_biezanow_prokocim.csv;miasto;BO.D12.21/26;"Biblioteka - miejsce na czasie";75000.00;991
+12_biezanow_prokocim.csv;miasto;BO.D12.25/26;"Lepiej widoczny pieszy na przejściu na ulicy Bieżanowskiej";50000.00;987
+12_biezanow_prokocim.csv;miasto;BO.D12.1/26;"Wykonanie siłowni plenerowej na os. Kozłówek.";250000.00;835
+12_biezanow_prokocim.csv;miasto;BO.D12.8/26;"Zajęcia biegowe dla mieszkańców dzielnicy Bieżanów-Prokocim";8200.00;391
+12_biezanow_prokocim.csv;miasto;BO.D12.28/26;"Muzyka i Sacrum Gospelovo";6700.00;228
+12_biezanow_prokocim.csv;zachlanny;BO.D12.19/26;"Zdrowszy i piękniejszy Park Złocień dla wszystkich";450000.00;2750
+12_biezanow_prokocim.csv;zachlanny;BO.D12.32/26;"Park linowy w Parku Aleksandry";1050000.00;2000
+12_biezanow_prokocim.csv;zachlanny;BO.D12.13/26;"Nowoczesny pojazd do walki z powodzią dla strażaków z JRG";180000.00;1770
+12_biezanow_prokocim.csv;zachlanny;BO.D12.7/26;"DOŚWIETLENIE NIEBEZPIECZNEGO PRZEJŚCIA NA UL. TELIGI";51000.00;1759
+12_biezanow_prokocim.csv;zachlanny;BO.D12.22/26;"Muzyka Mistrzów w Sanktuarium Najświętszej Rodziny";209997.00;1575
+12_biezanow_prokocim.csv;zachlanny;BO.D12.9/26;"ZIELONY POCHŁANIACZ PYŁÓW I ZANIECZYSZCZEŃ W DZIELNICY XII";59000.00;1472
+12_biezanow_prokocim.csv;zachlanny;BO.D12.30/26;"Szkoła Podstawowa nr 20 na SPORTOWO";320000.00;1251
+12_biezanow_prokocim.csv;zachlanny;BO.D12.39/26;"Bezpieczna Dwunastka: Lokalne centrum wsparcia kryzysowego";96435.00;1134
+12_biezanow_prokocim.csv;zachlanny;BO.D12.21/26;"Biblioteka - miejsce na czasie";75000.00;991
+12_biezanow_prokocim.csv;zachlanny;BO.D12.25/26;"Lepiej widoczny pieszy na przejściu na ulicy Bieżanowskiej";50000.00;987
+12_biezanow_prokocim.csv;zachlanny;BO.D12.1/26;"Wykonanie siłowni plenerowej na os. Kozłówek.";250000.00;835
+12_biezanow_prokocim.csv;zachlanny;BO.D12.8/26;"Zajęcia biegowe dla mieszkańców dzielnicy Bieżanów-Prokocim";8200.00;391
+12_biezanow_prokocim.csv;zachlanny;BO.D12.28/26;"Muzyka i Sacrum Gospelovo";6700.00;228
+12_biezanow_prokocim.csv;dp_budzet_zl;BO.D12.19/26;"Zdrowszy i piękniejszy Park Złocień dla wszystkich";450000.00;2750
+12_biezanow_prokocim.csv;dp_budzet_zl;BO.D12.13/26;"Nowoczesny pojazd do walki z powodzią dla strażaków z JRG";180000.00;1770
+12_biezanow_prokocim.csv;dp_budzet_zl;BO.D12.7/26;"DOŚWIETLENIE NIEBEZPIECZNEGO PRZEJŚCIA NA UL. TELIGI";51000.00;1759
+12_biezanow_prokocim.csv;dp_budzet_zl;BO.D12.22/26;"Muzyka Mistrzów w Sanktuarium Najświętszej Rodziny";209997.00;1575
+12_biezanow_prokocim.csv;dp_budzet_zl;BO.D12.9/26;"ZIELONY POCHŁANIACZ PYŁÓW I ZANIECZYSZCZEŃ W DZIELNICY XII";59000.00;1472
+12_biezanow_prokocim.csv;dp_budzet_zl;BO.D12.30/26;"Szkoła Podstawowa nr 20 na SPORTOWO";320000.00;1251
+12_biezanow_prokocim.csv;dp_budzet_zl;BO.D12.39/26;"Bezpieczna Dwunastka: Lokalne centrum wsparcia kryzysowego";96435.00;1134
+12_biezanow_prokocim.csv;dp_budzet_zl;BO.D12.21/26;"Biblioteka - miejsce na czasie";75000.00;991
+12_biezanow_prokocim.csv;dp_budzet_zl;BO.D12.25/26;"Lepiej widoczny pieszy na przejściu na ulicy Bieżanowskiej";50000.00;987
+12_biezanow_prokocim.csv;dp_budzet_zl;BO.D12.10/26;"SKATEPARK ORAZ ALEJKA ROWEROWA";300000.00;965
+12_biezanow_prokocim.csv;dp_budzet_zl;BO.D12.1/26;"Wykonanie siłowni plenerowej na os. Kozłówek.";250000.00;835
+12_biezanow_prokocim.csv;dp_budzet_zl;BO.D12.26/26;"Książkomat dla filii biblioteki przy ul. Teligi";260000.00;774
+12_biezanow_prokocim.csv;dp_budzet_zl;BO.D12.8/26;"Zajęcia biegowe dla mieszkańców dzielnicy Bieżanów-Prokocim";8200.00;391
+12_biezanow_prokocim.csv;dp_budzet_zl;BO.D12.27/26;"Muzyka i Sacrum Klasycznie";23100.00;379
+12_biezanow_prokocim.csv;dp_budzet_zl;BO.D12.37/26;"Majsterkowanie dla dzieci z dzielnicy w SP 157, SP 24 i SP";88000.00;338
+12_biezanow_prokocim.csv;dp_budzet_zl;BO.D12.23/26;"Joga w Parku Aleksandry";20500.00;331
+12_biezanow_prokocim.csv;dp_budzet_zl;BO.D12.28/26;"Muzyka i Sacrum Gospelovo";6700.00;228
+12_biezanow_prokocim.csv;dp_punkty_grosze;BO.D12.19/26;"Zdrowszy i piękniejszy Park Złocień dla wszystkich";450000.00;2750
+12_biezanow_prokocim.csv;dp_punkty_grosze;BO.D12.13/26;"Nowoczesny pojazd do walki z powodzią dla strażaków z JRG";180000.00;1770
+12_biezanow_prokocim.csv;dp_punkty_grosze;BO.D12.7/26;"DOŚWIETLENIE NIEBEZPIECZNEGO PRZEJŚCIA NA UL. TELIGI";51000.00;1759
+12_biezanow_prokocim.csv;dp_punkty_grosze;BO.D12.22/26;"Muzyka Mistrzów w Sanktuarium Najświętszej Rodziny";209997.00;1575
+12_biezanow_prokocim.csv;dp_punkty_grosze;BO.D12.9/26;"ZIELONY POCHŁANIACZ PYŁÓW I ZANIECZYSZCZEŃ W DZIELNICY XII";59000.00;1472
+12_biezanow_prokocim.csv;dp_punkty_grosze;BO.D12.30/26;"Szkoła Podstawowa nr 20 na SPORTOWO";320000.00;1251
+12_biezanow_prokocim.csv;dp_punkty_grosze;BO.D12.39/26;"Bezpieczna Dwunastka: Lokalne centrum wsparcia kryzysowego";96435.00;1134
+12_biezanow_prokocim.csv;dp_punkty_grosze;BO.D12.21/26;"Biblioteka - miejsce na czasie";75000.00;991
+12_biezanow_prokocim.csv;dp_punkty_grosze;BO.D12.25/26;"Lepiej widoczny pieszy na przejściu na ulicy Bieżanowskiej";50000.00;987
+12_biezanow_prokocim.csv;dp_punkty_grosze;BO.D12.10/26;"SKATEPARK ORAZ ALEJKA ROWEROWA";300000.00;965
+12_biezanow_prokocim.csv;dp_punkty_grosze;BO.D12.1/26;"Wykonanie siłowni plenerowej na os. Kozłówek.";250000.00;835
+12_biezanow_prokocim.csv;dp_punkty_grosze;BO.D12.26/26;"Książkomat dla filii biblioteki przy ul. Teligi";260000.00;774
+12_biezanow_prokocim.csv;dp_punkty_grosze;BO.D12.8/26;"Zajęcia biegowe dla mieszkańców dzielnicy Bieżanów-Prokocim";8200.00;391
+12_biezanow_prokocim.csv;dp_punkty_grosze;BO.D12.27/26;"Muzyka i Sacrum Klasycznie";23100.00;379
+12_biezanow_prokocim.csv;dp_punkty_grosze;BO.D12.37/26;"Majsterkowanie dla dzieci z dzielnicy w SP 157, SP 24 i SP";88000.00;338
+12_biezanow_prokocim.csv;dp_punkty_grosze;BO.D12.23/26;"Joga w Parku Aleksandry";20500.00;331
+12_biezanow_prokocim.csv;dp_punkty_grosze;BO.D12.28/26;"Muzyka i Sacrum Gospelovo";6700.00;228
+13_podgorze.csv;miasto;BO.D13.45/26;"Stawiamy na zieleń (Lipska, Bagrowa, Rybitwy, Zabłocie)";720000.00;3327
+13_podgorze.csv;miasto;BO.D13.36/26;"OGRÓD PŁASZÓW po nowemu!";750000.00;2525
+13_podgorze.csv;miasto;BO.D13.10/26;"Park Wierzbowy - nowy park na Małym Płaszowie";80000.00;1376
+13_podgorze.csv;miasto;BO.D13.22/26;"Nowa fontanna na Rynku Podgórskim";750000.00;1376
+13_podgorze.csv;miasto;BO.D13.2/26;"FLOW PARK przy ul. Myśliwskiej";300000.00;1306
+13_podgorze.csv;miasto;BO.D13.19/26;"ZIELONE WYSPY ZAMIAST BETONOZY";150000.00;1287
+13_podgorze.csv;miasto;BO.D13.40/26;"Dożynki na osiedlu Przewóz - ""Jak się bawią ludzie""";180000.00;970
+13_podgorze.csv;miasto;BO.D13.34/26;"Spacery przyrodnicze w Podgórzu";15000.00;263
+13_podgorze.csv;miasto;BO.D13.13/26;"Podgórze ratuje życie - akcje krwiodawcze";10000.00;218
+13_podgorze.csv;zachlanny;BO.D13.45/26;"Stawiamy na zieleń (Lipska, Bagrowa, Rybitwy, Zabłocie)";720000.00;3327
+13_podgorze.csv;zachlanny;BO.D13.36/26;"OGRÓD PŁASZÓW po nowemu!";750000.00;2525
+13_podgorze.csv;zachlanny;BO.D13.10/26;"Park Wierzbowy - nowy park na Małym Płaszowie";80000.00;1376
+13_podgorze.csv;zachlanny;BO.D13.22/26;"Nowa fontanna na Rynku Podgórskim";750000.00;1376
+13_podgorze.csv;zachlanny;BO.D13.2/26;"FLOW PARK przy ul. Myśliwskiej";300000.00;1306
+13_podgorze.csv;zachlanny;BO.D13.19/26;"ZIELONE WYSPY ZAMIAST BETONOZY";150000.00;1287
+13_podgorze.csv;zachlanny;BO.D13.40/26;"Dożynki na osiedlu Przewóz - ""Jak się bawią ludzie""";180000.00;970
+13_podgorze.csv;zachlanny;BO.D13.34/26;"Spacery przyrodnicze w Podgórzu";15000.00;263
+13_podgorze.csv;zachlanny;BO.D13.13/26;"Podgórze ratuje życie - akcje krwiodawcze";10000.00;218
+13_podgorze.csv;dp_budzet_zl;BO.D13.45/26;"Stawiamy na zieleń (Lipska, Bagrowa, Rybitwy, Zabłocie)";720000.00;3327
+13_podgorze.csv;dp_budzet_zl;BO.D13.10/26;"Park Wierzbowy - nowy park na Małym Płaszowie";80000.00;1376
+13_podgorze.csv;dp_budzet_zl;BO.D13.2/26;"FLOW PARK przy ul. Myśliwskiej";300000.00;1306
+13_podgorze.csv;dp_budzet_zl;BO.D13.19/26;"ZIELONE WYSPY ZAMIAST BETONOZY";150000.00;1287
+13_podgorze.csv;dp_budzet_zl;BO.D13.23/26;"Zielona brama Józefińskiej";350000.00;1274
+13_podgorze.csv;dp_budzet_zl;BO.D13.43/26;"Bezpieczna szatnia w SP 29 - Szkoła na Dachu Krakowa";295000.00;1260
+13_podgorze.csv;dp_budzet_zl;BO.D13.53/26;"Straż Pożarna w służbie Ochrony Ludności i Obrony Cywilnej";345000.00;1234
+13_podgorze.csv;dp_budzet_zl;BO.D13.40/26;"Dożynki na osiedlu Przewóz - ""Jak się bawią ludzie""";180000.00;970
+13_podgorze.csv;dp_budzet_zl;BO.D13.60/26;"Nasza Szkoła - bezpieczna, nowoczesna, otwarta.";160000.00;878
+13_podgorze.csv;dp_budzet_zl;BO.D13.50/26;"KIOSK na Rynku Podgórskim - mikro-scena kultury i spotkań";51000.00;500
+13_podgorze.csv;dp_budzet_zl;BO.D13.20/26;"Ruch to zdrowie.";41300.00;450
+13_podgorze.csv;dp_budzet_zl;BO.D13.56/26;"Pitnik przy Smoczym Skwerze i Orliku";120000.00;428
+13_podgorze.csv;dp_budzet_zl;BO.D13.52/26;"Społeczna Pasieka Miodowa - Chrońmy Pszczoły";38000.00;383
+13_podgorze.csv;dp_budzet_zl;BO.D13.61/26;"Ożywmy naszą dzielnicę sport, integracja i wspólne pikniki.";63000.00;366
+13_podgorze.csv;dp_budzet_zl;BO.D13.34/26;"Spacery przyrodnicze w Podgórzu";15000.00;263
+13_podgorze.csv;dp_budzet_zl;BO.D13.13/26;"Podgórze ratuje życie - akcje krwiodawcze";10000.00;218
+13_podgorze.csv;dp_budzet_zl;BO.D13.59/26;"Buduj i odkrywaj - kreatywne warsztaty dla dzieci";18000.00;108
+13_podgorze.csv;dp_budzet_zl;BO.D13.24/26;"Tablica informująca o lokalizacji w Julagu I Płaszów";11000.00;70
+13_podgorze.csv;dp_punkty_grosze;BO.D13.45/26;"Stawiamy na zieleń (Lipska, Bagrowa, Rybitwy, Zabłocie)";720000.00;3327
+13_podgorze.csv;dp_punkty_grosze;BO.D13.10/26;"Park Wierzbowy - nowy park na Małym Płaszowie";80000.00;1376
+13_podgorze.csv;dp_punkty_grosze;BO.D13.2/26;"FLOW PARK przy ul. Myśliwskiej";300000.00;1306
+13_podgorze.csv;dp_punkty_grosze;BO.D13.19/26;"ZIELONE WYSPY ZAMIAST BETONOZY";150000.00;1287
+13_podgorze.csv;dp_punkty_grosze;BO.D13.23/26;"Zielona brama Józefińskiej";350000.00;1274
+13_podgorze.csv;dp_punkty_grosze;BO.D13.43/26;"Bezpieczna szatnia w SP 29 - Szkoła na Dachu Krakowa";295000.00;1260
+13_podgorze.csv;dp_punkty_grosze;BO.D13.53/26;"Straż Pożarna w służbie Ochrony Ludności i Obrony Cywilnej";345000.00;1234
+13_podgorze.csv;dp_punkty_grosze;BO.D13.40/26;"Dożynki na osiedlu Przewóz - ""Jak się bawią ludzie""";180000.00;970
+13_podgorze.csv;dp_punkty_grosze;BO.D13.60/26;"Nasza Szkoła - bezpieczna, nowoczesna, otwarta.";160000.00;878
+13_podgorze.csv;dp_punkty_grosze;BO.D13.50/26;"KIOSK na Rynku Podgórskim - mikro-scena kultury i spotkań";51000.00;500
+13_podgorze.csv;dp_punkty_grosze;BO.D13.20/26;"Ruch to zdrowie.";41300.00;450
+13_podgorze.csv;dp_punkty_grosze;BO.D13.56/26;"Pitnik przy Smoczym Skwerze i Orliku";120000.00;428
+13_podgorze.csv;dp_punkty_grosze;BO.D13.52/26;"Społeczna Pasieka Miodowa - Chrońmy Pszczoły";38000.00;383
+13_podgorze.csv;dp_punkty_grosze;BO.D13.61/26;"Ożywmy naszą dzielnicę sport, integracja i wspólne pikniki.";63000.00;366
+13_podgorze.csv;dp_punkty_grosze;BO.D13.34/26;"Spacery przyrodnicze w Podgórzu";15000.00;263
+13_podgorze.csv;dp_punkty_grosze;BO.D13.13/26;"Podgórze ratuje życie - akcje krwiodawcze";10000.00;218
+13_podgorze.csv;dp_punkty_grosze;BO.D13.59/26;"Buduj i odkrywaj - kreatywne warsztaty dla dzieci";18000.00;108
+13_podgorze.csv;dp_punkty_grosze;BO.D13.24/26;"Tablica informująca o lokalizacji w Julagu I Płaszów";11000.00;70
+14_czyzyny.csv;miasto;BO.D14.1/26;"Drzewa i krzewy w dzielnicy CZYŻYNY!";600000.00;3784
+14_czyzyny.csv;miasto;BO.D14.10/26;"Park dzieci i młodzieży";530000.00;3532
+14_czyzyny.csv;miasto;BO.D14.2/26;"Boisko sportowe przy ul. Centralnej";430000.00;2099
+14_czyzyny.csv;miasto;BO.D14.4/26;"Ratujemy. Pomagamy. Szkolimy - sprzęt dla strażaków z JRG";29500.00;1349
+14_czyzyny.csv;miasto;BO.D14.13/26;"Lodówki społeczne na terenie Czyżyn";96750.00;1271
+14_czyzyny.csv;miasto;BO.D14.9/26;"Truchtaj razem z Nami! (duża pętla 3300>2500m)";70000.00;633
+14_czyzyny.csv;miasto;BO.D14.12/26;"Czytamy w Czyżynach";300000.00;603
+14_czyzyny.csv;miasto;BO.D14.6/26;"Zajęcia biegowe dla mieszkańców dzielnicy XIV Czyżyny ,";8200.00;441
+14_czyzyny.csv;zachlanny;BO.D14.1/26;"Drzewa i krzewy w dzielnicy CZYŻYNY!";600000.00;3784
+14_czyzyny.csv;zachlanny;BO.D14.10/26;"Park dzieci i młodzieży";530000.00;3532
+14_czyzyny.csv;zachlanny;BO.D14.2/26;"Boisko sportowe przy ul. Centralnej";430000.00;2099
+14_czyzyny.csv;zachlanny;BO.D14.4/26;"Ratujemy. Pomagamy. Szkolimy - sprzęt dla strażaków z JRG";29500.00;1349
+14_czyzyny.csv;zachlanny;BO.D14.13/26;"Lodówki społeczne na terenie Czyżyn";96750.00;1271
+14_czyzyny.csv;zachlanny;BO.D14.9/26;"Truchtaj razem z Nami! (duża pętla 3300>2500m)";70000.00;633
+14_czyzyny.csv;zachlanny;BO.D14.12/26;"Czytamy w Czyżynach";300000.00;603
+14_czyzyny.csv;zachlanny;BO.D14.6/26;"Zajęcia biegowe dla mieszkańców dzielnicy XIV Czyżyny ,";8200.00;441
+14_czyzyny.csv;dp_budzet_zl;BO.D14.1/26;"Drzewa i krzewy w dzielnicy CZYŻYNY!";600000.00;3784
+14_czyzyny.csv;dp_budzet_zl;BO.D14.10/26;"Park dzieci i młodzieży";530000.00;3532
+14_czyzyny.csv;dp_budzet_zl;BO.D14.2/26;"Boisko sportowe przy ul. Centralnej";430000.00;2099
+14_czyzyny.csv;dp_budzet_zl;BO.D14.4/26;"Ratujemy. Pomagamy. Szkolimy - sprzęt dla strażaków z JRG";29500.00;1349
+14_czyzyny.csv;dp_budzet_zl;BO.D14.13/26;"Lodówki społeczne na terenie Czyżyn";96750.00;1271
+14_czyzyny.csv;dp_budzet_zl;BO.D14.9/26;"Truchtaj razem z Nami! (duża pętla 3300>2500m)";70000.00;633
+14_czyzyny.csv;dp_budzet_zl;BO.D14.12/26;"Czytamy w Czyżynach";300000.00;603
+14_czyzyny.csv;dp_budzet_zl;BO.D14.6/26;"Zajęcia biegowe dla mieszkańców dzielnicy XIV Czyżyny ,";8200.00;441
+14_czyzyny.csv;dp_punkty_grosze;BO.D14.1/26;"Drzewa i krzewy w dzielnicy CZYŻYNY!";600000.00;3784
+14_czyzyny.csv;dp_punkty_grosze;BO.D14.10/26;"Park dzieci i młodzieży";530000.00;3532
+14_czyzyny.csv;dp_punkty_grosze;BO.D14.2/26;"Boisko sportowe przy ul. Centralnej";430000.00;2099
+14_czyzyny.csv;dp_punkty_grosze;BO.D14.4/26;"Ratujemy. Pomagamy. Szkolimy - sprzęt dla strażaków z JRG";29500.00;1349
+14_czyzyny.csv;dp_punkty_grosze;BO.D14.13/26;"Lodówki społeczne na terenie Czyżyn";96750.00;1271
+14_czyzyny.csv;dp_punkty_grosze;BO.D14.9/26;"Truchtaj razem z Nami! (duża pętla 3300>2500m)";70000.00;633
+14_czyzyny.csv;dp_punkty_grosze;BO.D14.12/26;"Czytamy w Czyżynach";300000.00;603
+14_czyzyny.csv;dp_punkty_grosze;BO.D14.6/26;"Zajęcia biegowe dla mieszkańców dzielnicy XIV Czyżyny ,";8200.00;441
+15_mistrzejowice.csv;miasto;BO.D15.6/26;"Poprawa bezpieczeństwa przejścia dla pieszych na ul. Piasta Kołodzieja";45000.00;1721
+15_mistrzejowice.csv;miasto;BO.D15.20/26;"Park kieszonkowy przy ul. Bohomolca - ""Zielone Boisko Oświecenia""";550000.00;1597
+15_mistrzejowice.csv;miasto;BO.D15.2/26;"Poidełko dla ludzi i zwierząt na Plantach Mistrzejowickich";200000.00;1382
+15_mistrzejowice.csv;miasto;BO.D15.12/26;"Eko - Piastów";115000.00;1072
+15_mistrzejowice.csv;miasto;BO.D15.1/26;"Zadbajmy o ptaki w Mistrzejowicach vol.";25000.00;1023
+15_mistrzejowice.csv;miasto;BO.D15.13/26;"Komiksy, gry planszowe,audiobooki w mistrzejowickich filiach";60000.00;892
+15_mistrzejowice.csv;miasto;BO.D15.3/26;"Doświetlenie przejść dla pieszych przy Przedszkolu nr";145000.00;746
+15_mistrzejowice.csv;miasto;BO.D15.19/26;"Zielony Skwer pamięci Ks. Józefa Proroka - Dąb Józef";60000.00;691
+15_mistrzejowice.csv;miasto;BO.D15.17/26;"Nie siedź w domu - idź do Mirage";171000.00;629
+15_mistrzejowice.csv;miasto;BO.D15.21/26;"Pickleball";150000.00;596
+15_mistrzejowice.csv;miasto;BO.D15.5/26;"Koncert znanej dziecięcej góralskiej kapeli";235210.00;363
+15_mistrzejowice.csv;miasto;BO.D15.14/26;"Nordic walking dla każdego w parkach Mistrzejowic";11800.00;332
+15_mistrzejowice.csv;miasto;BO.D15.16/26;"Piórka, Pacynki i Emocje: Literackie Show dla Maluchów 2-4";18400.00;65
+15_mistrzejowice.csv;zachlanny;BO.D15.6/26;"Poprawa bezpieczeństwa przejścia dla pieszych na ul. Piasta Kołodzieja";45000.00;1721
+15_mistrzejowice.csv;zachlanny;BO.D15.20/26;"Park kieszonkowy przy ul. Bohomolca - ""Zielone Boisko Oświecenia""";550000.00;1597
+15_mistrzejowice.csv;zachlanny;BO.D15.2/26;"Poidełko dla ludzi i zwierząt na Plantach Mistrzejowickich";200000.00;1382
+15_mistrzejowice.csv;zachlanny;BO.D15.12/26;"Eko - Piastów";115000.00;1072
+15_mistrzejowice.csv;zachlanny;BO.D15.1/26;"Zadbajmy o ptaki w Mistrzejowicach vol.";25000.00;1023
+15_mistrzejowice.csv;zachlanny;BO.D15.13/26;"Komiksy, gry planszowe,audiobooki w mistrzejowickich filiach";60000.00;892
+15_mistrzejowice.csv;zachlanny;BO.D15.3/26;"Doświetlenie przejść dla pieszych przy Przedszkolu nr";145000.00;746
+15_mistrzejowice.csv;zachlanny;BO.D15.19/26;"Zielony Skwer pamięci Ks. Józefa Proroka - Dąb Józef";60000.00;691
+15_mistrzejowice.csv;zachlanny;BO.D15.17/26;"Nie siedź w domu - idź do Mirage";171000.00;629
+15_mistrzejowice.csv;zachlanny;BO.D15.21/26;"Pickleball";150000.00;596
+15_mistrzejowice.csv;zachlanny;BO.D15.5/26;"Koncert znanej dziecięcej góralskiej kapeli";235210.00;363
+15_mistrzejowice.csv;zachlanny;BO.D15.14/26;"Nordic walking dla każdego w parkach Mistrzejowic";11800.00;332
+15_mistrzejowice.csv;zachlanny;BO.D15.16/26;"Piórka, Pacynki i Emocje: Literackie Show dla Maluchów 2-4";18400.00;65
+15_mistrzejowice.csv;dp_budzet_zl;BO.D15.6/26;"Poprawa bezpieczeństwa przejścia dla pieszych na ul. Piasta Kołodzieja";45000.00;1721
+15_mistrzejowice.csv;dp_budzet_zl;BO.D15.20/26;"Park kieszonkowy przy ul. Bohomolca - ""Zielone Boisko Oświecenia""";550000.00;1597
+15_mistrzejowice.csv;dp_budzet_zl;BO.D15.2/26;"Poidełko dla ludzi i zwierząt na Plantach Mistrzejowickich";200000.00;1382
+15_mistrzejowice.csv;dp_budzet_zl;BO.D15.12/26;"Eko - Piastów";115000.00;1072
+15_mistrzejowice.csv;dp_budzet_zl;BO.D15.1/26;"Zadbajmy o ptaki w Mistrzejowicach vol.";25000.00;1023
+15_mistrzejowice.csv;dp_budzet_zl;BO.D15.13/26;"Komiksy, gry planszowe,audiobooki w mistrzejowickich filiach";60000.00;892
+15_mistrzejowice.csv;dp_budzet_zl;BO.D15.3/26;"Doświetlenie przejść dla pieszych przy Przedszkolu nr";145000.00;746
+15_mistrzejowice.csv;dp_budzet_zl;BO.D15.19/26;"Zielony Skwer pamięci Ks. Józefa Proroka - Dąb Józef";60000.00;691
+15_mistrzejowice.csv;dp_budzet_zl;BO.D15.17/26;"Nie siedź w domu - idź do Mirage";171000.00;629
+15_mistrzejowice.csv;dp_budzet_zl;BO.D15.21/26;"Pickleball";150000.00;596
+15_mistrzejowice.csv;dp_budzet_zl;BO.D15.5/26;"Koncert znanej dziecięcej góralskiej kapeli";235210.00;363
+15_mistrzejowice.csv;dp_budzet_zl;BO.D15.14/26;"Nordic walking dla każdego w parkach Mistrzejowic";11800.00;332
+15_mistrzejowice.csv;dp_budzet_zl;BO.D15.16/26;"Piórka, Pacynki i Emocje: Literackie Show dla Maluchów 2-4";18400.00;65
+15_mistrzejowice.csv;dp_punkty_grosze;BO.D15.6/26;"Poprawa bezpieczeństwa przejścia dla pieszych na ul. Piasta Kołodzieja";45000.00;1721
+15_mistrzejowice.csv;dp_punkty_grosze;BO.D15.20/26;"Park kieszonkowy przy ul. Bohomolca - ""Zielone Boisko Oświecenia""";550000.00;1597
+15_mistrzejowice.csv;dp_punkty_grosze;BO.D15.2/26;"Poidełko dla ludzi i zwierząt na Plantach Mistrzejowickich";200000.00;1382
+15_mistrzejowice.csv;dp_punkty_grosze;BO.D15.12/26;"Eko - Piastów";115000.00;1072
+15_mistrzejowice.csv;dp_punkty_grosze;BO.D15.1/26;"Zadbajmy o ptaki w Mistrzejowicach vol.";25000.00;1023
+15_mistrzejowice.csv;dp_punkty_grosze;BO.D15.13/26;"Komiksy, gry planszowe,audiobooki w mistrzejowickich filiach";60000.00;892
+15_mistrzejowice.csv;dp_punkty_grosze;BO.D15.3/26;"Doświetlenie przejść dla pieszych przy Przedszkolu nr";145000.00;746
+15_mistrzejowice.csv;dp_punkty_grosze;BO.D15.19/26;"Zielony Skwer pamięci Ks. Józefa Proroka - Dąb Józef";60000.00;691
+15_mistrzejowice.csv;dp_punkty_grosze;BO.D15.17/26;"Nie siedź w domu - idź do Mirage";171000.00;629
+15_mistrzejowice.csv;dp_punkty_grosze;BO.D15.21/26;"Pickleball";150000.00;596
+15_mistrzejowice.csv;dp_punkty_grosze;BO.D15.5/26;"Koncert znanej dziecięcej góralskiej kapeli";235210.00;363
+15_mistrzejowice.csv;dp_punkty_grosze;BO.D15.14/26;"Nordic walking dla każdego w parkach Mistrzejowic";11800.00;332
+15_mistrzejowice.csv;dp_punkty_grosze;BO.D15.16/26;"Piórka, Pacynki i Emocje: Literackie Show dla Maluchów 2-4";18400.00;65
+16_bienczyce.csv;miasto;BO.D16.15/26;"Kwitnące Wiśnie w Bieńczycach";46000.00;1935
+16_bienczyce.csv;miasto;BO.D16.10/26;"ZIELEŃ zamiast ruin - Nowe oblicze STAWU przy Kaczeńcowej w BIEŃCZYCACH";200000.00;1896
+16_bienczyce.csv;miasto;BO.D16.13/26;"Integracja dzieci i młodzieży przez Sport";716720.00;1093
+16_bienczyce.csv;zachlanny;BO.D16.15/26;"Kwitnące Wiśnie w Bieńczycach";46000.00;1935
+16_bienczyce.csv;zachlanny;BO.D16.10/26;"ZIELEŃ zamiast ruin - Nowe oblicze STAWU przy Kaczeńcowej w BIEŃCZYCACH";200000.00;1896
+16_bienczyce.csv;zachlanny;BO.D16.13/26;"Integracja dzieci i młodzieży przez Sport";716720.00;1093
+16_bienczyce.csv;dp_budzet_zl;BO.D16.15/26;"Kwitnące Wiśnie w Bieńczycach";46000.00;1935
+16_bienczyce.csv;dp_budzet_zl;BO.D16.10/26;"ZIELEŃ zamiast ruin - Nowe oblicze STAWU przy Kaczeńcowej w BIEŃCZYCACH";200000.00;1896
+16_bienczyce.csv;dp_budzet_zl;BO.D16.13/26;"Integracja dzieci i młodzieży przez Sport";716720.00;1093
+16_bienczyce.csv;dp_punkty_grosze;BO.D16.15/26;"Kwitnące Wiśnie w Bieńczycach";46000.00;1935
+16_bienczyce.csv;dp_punkty_grosze;BO.D16.10/26;"ZIELEŃ zamiast ruin - Nowe oblicze STAWU przy Kaczeńcowej w BIEŃCZYCACH";200000.00;1896
+16_bienczyce.csv;dp_punkty_grosze;BO.D16.13/26;"Integracja dzieci i młodzieży przez Sport";716720.00;1093
+17_wzgorza_krzeslawickie.csv;miasto;BO.D17.13/26;"Budowa chodnika przy ulicy Glinik - trzeci etap";990000.00;2670
+17_wzgorza_krzeslawickie.csv;miasto;BO.D17.14/26;"Zintegrujmy się w Wadowie - impreza plenerowa";218781.00;1792
+17_wzgorza_krzeslawickie.csv;miasto;BO.D17.1/26;"Bądź na bieżąco-informacja pasażerska o autobusach/ruchu";990880.00;1258
+17_wzgorza_krzeslawickie.csv;miasto;BO.D17.15/26;"Chodźże z nami do kina i teatru";35000.00;862
+17_wzgorza_krzeslawickie.csv;miasto;BO.D17.12/26;"Rodzinny Ogród Wrażeń na nowo!";55000.00;472
+17_wzgorza_krzeslawickie.csv;miasto;BO.D17.7/26;"Kreatywne lato dla dzieci w Zesławicach";32200.00;431
+17_wzgorza_krzeslawickie.csv;miasto;BO.D17.8/26;"Twoje dziecko mówi wyraźnie - spotkania z logopedą";22150.00;374
+17_wzgorza_krzeslawickie.csv;miasto;BO.D17.17/26;"TRENINGI PODBIEGÓW W NATURALNYM TERENIE PARKU ZIELONY JAR";16000.00;367
+17_wzgorza_krzeslawickie.csv;miasto;BO.D17.6/26;"Piękny umysł - nauka języka angielskiego";17120.00;253
+17_wzgorza_krzeslawickie.csv;miasto;BO.D17.25/26;"Familiada jak za dawnych lat - Kocham Wzgórza Krzesławickie";70500.00;177
+17_wzgorza_krzeslawickie.csv;miasto;BO.D17.21/26;"Biblioteczka plenerowa - książkodzielnia os. Na Wzgórzach";17500.00;144
+17_wzgorza_krzeslawickie.csv;miasto;BO.D17.20/26;"Senioralne wędrówki - spacery po Krakowie";5000.00;106
+17_wzgorza_krzeslawickie.csv;zachlanny;BO.D17.13/26;"Budowa chodnika przy ulicy Glinik - trzeci etap";990000.00;2670
+17_wzgorza_krzeslawickie.csv;zachlanny;BO.D17.14/26;"Zintegrujmy się w Wadowie - impreza plenerowa";218781.00;1792
+17_wzgorza_krzeslawickie.csv;zachlanny;BO.D17.1/26;"Bądź na bieżąco-informacja pasażerska o autobusach/ruchu";990880.00;1258
+17_wzgorza_krzeslawickie.csv;zachlanny;BO.D17.15/26;"Chodźże z nami do kina i teatru";35000.00;862
+17_wzgorza_krzeslawickie.csv;zachlanny;BO.D17.12/26;"Rodzinny Ogród Wrażeń na nowo!";55000.00;472
+17_wzgorza_krzeslawickie.csv;zachlanny;BO.D17.7/26;"Kreatywne lato dla dzieci w Zesławicach";32200.00;431
+17_wzgorza_krzeslawickie.csv;zachlanny;BO.D17.8/26;"Twoje dziecko mówi wyraźnie - spotkania z logopedą";22150.00;374
+17_wzgorza_krzeslawickie.csv;zachlanny;BO.D17.17/26;"TRENINGI PODBIEGÓW W NATURALNYM TERENIE PARKU ZIELONY JAR";16000.00;367
+17_wzgorza_krzeslawickie.csv;zachlanny;BO.D17.6/26;"Piękny umysł - nauka języka angielskiego";17120.00;253
+17_wzgorza_krzeslawickie.csv;zachlanny;BO.D17.25/26;"Familiada jak za dawnych lat - Kocham Wzgórza Krzesławickie";70500.00;177
+17_wzgorza_krzeslawickie.csv;zachlanny;BO.D17.21/26;"Biblioteczka plenerowa - książkodzielnia os. Na Wzgórzach";17500.00;144
+17_wzgorza_krzeslawickie.csv;zachlanny;BO.D17.20/26;"Senioralne wędrówki - spacery po Krakowie";5000.00;106
+17_wzgorza_krzeslawickie.csv;dp_budzet_zl;BO.D17.13/26;"Budowa chodnika przy ulicy Glinik - trzeci etap";990000.00;2670
+17_wzgorza_krzeslawickie.csv;dp_budzet_zl;BO.D17.14/26;"Zintegrujmy się w Wadowie - impreza plenerowa";218781.00;1792
+17_wzgorza_krzeslawickie.csv;dp_budzet_zl;BO.D17.15/26;"Chodźże z nami do kina i teatru";35000.00;862
+17_wzgorza_krzeslawickie.csv;dp_budzet_zl;BO.D17.23/26;"Zakole integruje";333500.00;689
+17_wzgorza_krzeslawickie.csv;dp_budzet_zl;BO.D17.11/26;"Boisko Zielony Jar - oświetlenie i małe bramki";265000.00;636
+17_wzgorza_krzeslawickie.csv;dp_budzet_zl;BO.D17.2/26;"W zdrowym ciele zdrowy duch-siłownia na świeżym powietrzu";280000.00;496
+17_wzgorza_krzeslawickie.csv;dp_budzet_zl;BO.D17.12/26;"Rodzinny Ogród Wrażeń na nowo!";55000.00;472
+17_wzgorza_krzeslawickie.csv;dp_budzet_zl;BO.D17.7/26;"Kreatywne lato dla dzieci w Zesławicach";32200.00;431
+17_wzgorza_krzeslawickie.csv;dp_budzet_zl;BO.D17.8/26;"Twoje dziecko mówi wyraźnie - spotkania z logopedą";22150.00;374
+17_wzgorza_krzeslawickie.csv;dp_budzet_zl;BO.D17.17/26;"TRENINGI PODBIEGÓW W NATURALNYM TERENIE PARKU ZIELONY JAR";16000.00;367
+17_wzgorza_krzeslawickie.csv;dp_budzet_zl;BO.D17.6/26;"Piękny umysł - nauka języka angielskiego";17120.00;253
+17_wzgorza_krzeslawickie.csv;dp_budzet_zl;BO.D17.25/26;"Familiada jak za dawnych lat - Kocham Wzgórza Krzesławickie";70500.00;177
+17_wzgorza_krzeslawickie.csv;dp_budzet_zl;BO.D17.21/26;"Biblioteczka plenerowa - książkodzielnia os. Na Wzgórzach";17500.00;144
+17_wzgorza_krzeslawickie.csv;dp_budzet_zl;BO.D17.20/26;"Senioralne wędrówki - spacery po Krakowie";5000.00;106
+17_wzgorza_krzeslawickie.csv;dp_budzet_zl;BO.D17.3/26;"Warsztaty Międzypokoleniowe - Blisko domu. Razem. Z pasją.";55500.00;94
+17_wzgorza_krzeslawickie.csv;dp_punkty_grosze;BO.D17.13/26;"Budowa chodnika przy ulicy Glinik - trzeci etap";990000.00;2670
+17_wzgorza_krzeslawickie.csv;dp_punkty_grosze;BO.D17.14/26;"Zintegrujmy się w Wadowie - impreza plenerowa";218781.00;1792
+17_wzgorza_krzeslawickie.csv;dp_punkty_grosze;BO.D17.15/26;"Chodźże z nami do kina i teatru";35000.00;862
+17_wzgorza_krzeslawickie.csv;dp_punkty_grosze;BO.D17.23/26;"Zakole integruje";333500.00;689
+17_wzgorza_krzeslawickie.csv;dp_punkty_grosze;BO.D17.11/26;"Boisko Zielony Jar - oświetlenie i małe bramki";265000.00;636
+17_wzgorza_krzeslawickie.csv;dp_punkty_grosze;BO.D17.2/26;"W zdrowym ciele zdrowy duch-siłownia na świeżym powietrzu";280000.00;496
+17_wzgorza_krzeslawickie.csv;dp_punkty_grosze;BO.D17.12/26;"Rodzinny Ogród Wrażeń na nowo!";55000.00;472
+17_wzgorza_krzeslawickie.csv;dp_punkty_grosze;BO.D17.7/26;"Kreatywne lato dla dzieci w Zesławicach";32200.00;431
+17_wzgorza_krzeslawickie.csv;dp_punkty_grosze;BO.D17.8/26;"Twoje dziecko mówi wyraźnie - spotkania z logopedą";22150.00;374
+17_wzgorza_krzeslawickie.csv;dp_punkty_grosze;BO.D17.17/26;"TRENINGI PODBIEGÓW W NATURALNYM TERENIE PARKU ZIELONY JAR";16000.00;367
+17_wzgorza_krzeslawickie.csv;dp_punkty_grosze;BO.D17.6/26;"Piękny umysł - nauka języka angielskiego";17120.00;253
+17_wzgorza_krzeslawickie.csv;dp_punkty_grosze;BO.D17.25/26;"Familiada jak za dawnych lat - Kocham Wzgórza Krzesławickie";70500.00;177
+17_wzgorza_krzeslawickie.csv;dp_punkty_grosze;BO.D17.21/26;"Biblioteczka plenerowa - książkodzielnia os. Na Wzgórzach";17500.00;144
+17_wzgorza_krzeslawickie.csv;dp_punkty_grosze;BO.D17.20/26;"Senioralne wędrówki - spacery po Krakowie";5000.00;106
+17_wzgorza_krzeslawickie.csv;dp_punkty_grosze;BO.D17.3/26;"Warsztaty Międzypokoleniowe - Blisko domu. Razem. Z pasją.";55500.00;94
+18_nowa_huta.csv;miasto;BO.D18.9/26;"W Jedności siła, jednością mieszkańcy";404940.00;1557
+18_nowa_huta.csv;miasto;BO.D18.18/26;"MIESZKAŃCY Z KLUBEM ""HERKULES"" BRANICE";1235000.00;1242
+18_nowa_huta.csv;miasto;BO.D18.16/26;"Oświetlone przejścia - bezpieczniej na pasach";315000.00;1194
+18_nowa_huta.csv;miasto;BO.D18.10/26;"Chałupki - Klub Karino, Energia która Łączy.";139000.00;1065
+18_nowa_huta.csv;miasto;BO.D18.31/26;"Świąteczna Nowa Huta: Jarmark pod Gwiazdami";340173.00;791
+18_nowa_huta.csv;miasto;BO.D18.1/26;"Wypas na Łąkach Nowohuckich";110000.00;669
+18_nowa_huta.csv;miasto;BO.D18.41/26;"Nowohucka sieć AED 10 defibrylatorów";100000.00;668
+18_nowa_huta.csv;miasto;BO.D18.27/26;"Donice Nowej Huty - Przywracamy detale";495000.00;547
+18_nowa_huta.csv;miasto;BO.D18.28/26;"Kwitnąca Nowa Huta: Zielony Plan dla Nowej Huty";201000.00;466
+18_nowa_huta.csv;zachlanny;BO.D18.9/26;"W Jedności siła, jednością mieszkańcy";404940.00;1557
+18_nowa_huta.csv;zachlanny;BO.D18.18/26;"MIESZKAŃCY Z KLUBEM ""HERKULES"" BRANICE";1235000.00;1242
+18_nowa_huta.csv;zachlanny;BO.D18.16/26;"Oświetlone przejścia - bezpieczniej na pasach";315000.00;1194
+18_nowa_huta.csv;zachlanny;BO.D18.10/26;"Chałupki - Klub Karino, Energia która Łączy.";139000.00;1065
+18_nowa_huta.csv;zachlanny;BO.D18.31/26;"Świąteczna Nowa Huta: Jarmark pod Gwiazdami";340173.00;791
+18_nowa_huta.csv;zachlanny;BO.D18.1/26;"Wypas na Łąkach Nowohuckich";110000.00;669
+18_nowa_huta.csv;zachlanny;BO.D18.41/26;"Nowohucka sieć AED 10 defibrylatorów";100000.00;668
+18_nowa_huta.csv;zachlanny;BO.D18.27/26;"Donice Nowej Huty - Przywracamy detale";495000.00;547
+18_nowa_huta.csv;zachlanny;BO.D18.28/26;"Kwitnąca Nowa Huta: Zielony Plan dla Nowej Huty";201000.00;466
+18_nowa_huta.csv;dp_budzet_zl;BO.D18.9/26;"W Jedności siła, jednością mieszkańcy";404940.00;1557
+18_nowa_huta.csv;dp_budzet_zl;BO.D18.16/26;"Oświetlone przejścia - bezpieczniej na pasach";315000.00;1194
+18_nowa_huta.csv;dp_budzet_zl;BO.D18.10/26;"Chałupki - Klub Karino, Energia która Łączy.";139000.00;1065
+18_nowa_huta.csv;dp_budzet_zl;BO.D18.31/26;"Świąteczna Nowa Huta: Jarmark pod Gwiazdami";340173.00;791
+18_nowa_huta.csv;dp_budzet_zl;BO.D18.1/26;"Wypas na Łąkach Nowohuckich";110000.00;669
+18_nowa_huta.csv;dp_budzet_zl;BO.D18.41/26;"Nowohucka sieć AED 10 defibrylatorów";100000.00;668
+18_nowa_huta.csv;dp_budzet_zl;BO.D18.37/26;"Budowa alejki na działce nr 29/8 przy ulicy Branickiej.";350000.00;484
+18_nowa_huta.csv;dp_budzet_zl;BO.D18.28/26;"Kwitnąca Nowa Huta: Zielony Plan dla Nowej Huty";201000.00;466
+18_nowa_huta.csv;dp_budzet_zl;BO.D18.14/26;"Biblioteki bliżej mieszkańców";51000.00;459
+18_nowa_huta.csv;dp_budzet_zl;BO.D18.22/26;"Sąsiedzka integracja na Syrachowskiej !!! - II edycja";199000.00;395
+18_nowa_huta.csv;dp_budzet_zl;BO.D18.38/26;"Spotkajmy się we Wróżenicach";97400.00;369
+18_nowa_huta.csv;dp_budzet_zl;BO.D18.45/26;"Miejskie poidełka Plac Centralny i Aleja Róż";150000.00;342
+18_nowa_huta.csv;dp_budzet_zl;BO.D18.42/26;"BEZPIECZNE PRZEJŚCIE DLA PIESZYCH W STAREJ HUCIE";75000.00;331
+18_nowa_huta.csv;dp_budzet_zl;BO.D18.24/26;"Sport to zdrowie";81380.00;302
+18_nowa_huta.csv;dp_budzet_zl;BO.D18.36/26;"Kino pod chmurką w Parku Wiśniowy Sad";92500.00;291
+18_nowa_huta.csv;dp_budzet_zl;BO.D18.57/26;"Bezpieczna Nowa Huta - doświetlenie 4 przejść";190000.00;283
+18_nowa_huta.csv;dp_budzet_zl;BO.D18.32/26;"1000 wiosennych cebulek dla każdego z 23 osiedli Nowej Huty!";169500.00;259
+18_nowa_huta.csv;dp_budzet_zl;BO.D18.20/26;"Nowa Huta Kulturalna. Bezpłatna kultura dla mieszkańców.";22000.00;234
+18_nowa_huta.csv;dp_budzet_zl;BO.D18.49/26;"Nowohucka Biblioteka Otwarta e-booki i audiobooki";45000.00;224
+18_nowa_huta.csv;dp_budzet_zl;BO.D18.35/26;"Bliżej kultury z Klubem Jędruś po Małopolsce";40000.00;182
+18_nowa_huta.csv;dp_budzet_zl;BO.D18.13/26;"Bilety na wydarzenia kulturalne dla seniorów z Nowej Huty";36000.00;163
+18_nowa_huta.csv;dp_budzet_zl;BO.D18.29/26;"Polowanie na Ukwiecony Plac Centralny";84600.00;145
+18_nowa_huta.csv;dp_budzet_zl;BO.D18.12/26;"Zajęcia biegowe dla mieszkańców dzielnicy XVIII Nowa Huta";8200.00;132
+18_nowa_huta.csv;dp_budzet_zl;BO.D18.19/26;"Biblioteka to jest wszystko - ""Albik i silent disco""";10000.00;57
+18_nowa_huta.csv;dp_punkty_grosze;BO.D18.9/26;"W Jedności siła, jednością mieszkańcy";404940.00;1557
+18_nowa_huta.csv;dp_punkty_grosze;BO.D18.16/26;"Oświetlone przejścia - bezpieczniej na pasach";315000.00;1194
+18_nowa_huta.csv;dp_punkty_grosze;BO.D18.10/26;"Chałupki - Klub Karino, Energia która Łączy.";139000.00;1065
+18_nowa_huta.csv;dp_punkty_grosze;BO.D18.31/26;"Świąteczna Nowa Huta: Jarmark pod Gwiazdami";340173.00;791
+18_nowa_huta.csv;dp_punkty_grosze;BO.D18.1/26;"Wypas na Łąkach Nowohuckich";110000.00;669
+18_nowa_huta.csv;dp_punkty_grosze;BO.D18.41/26;"Nowohucka sieć AED 10 defibrylatorów";100000.00;668
+18_nowa_huta.csv;dp_punkty_grosze;BO.D18.37/26;"Budowa alejki na działce nr 29/8 przy ulicy Branickiej.";350000.00;484
+18_nowa_huta.csv;dp_punkty_grosze;BO.D18.28/26;"Kwitnąca Nowa Huta: Zielony Plan dla Nowej Huty";201000.00;466
+18_nowa_huta.csv;dp_punkty_grosze;BO.D18.14/26;"Biblioteki bliżej mieszkańców";51000.00;459
+18_nowa_huta.csv;dp_punkty_grosze;BO.D18.22/26;"Sąsiedzka integracja na Syrachowskiej !!! - II edycja";199000.00;395
+18_nowa_huta.csv;dp_punkty_grosze;BO.D18.38/26;"Spotkajmy się we Wróżenicach";97400.00;369
+18_nowa_huta.csv;dp_punkty_grosze;BO.D18.45/26;"Miejskie poidełka Plac Centralny i Aleja Róż";150000.00;342
+18_nowa_huta.csv;dp_punkty_grosze;BO.D18.42/26;"BEZPIECZNE PRZEJŚCIE DLA PIESZYCH W STAREJ HUCIE";75000.00;331
+18_nowa_huta.csv;dp_punkty_grosze;BO.D18.24/26;"Sport to zdrowie";81380.00;302
+18_nowa_huta.csv;dp_punkty_grosze;BO.D18.36/26;"Kino pod chmurką w Parku Wiśniowy Sad";92500.00;291
+18_nowa_huta.csv;dp_punkty_grosze;BO.D18.57/26;"Bezpieczna Nowa Huta - doświetlenie 4 przejść";190000.00;283
+18_nowa_huta.csv;dp_punkty_grosze;BO.D18.32/26;"1000 wiosennych cebulek dla każdego z 23 osiedli Nowej Huty!";169500.00;259
+18_nowa_huta.csv;dp_punkty_grosze;BO.D18.20/26;"Nowa Huta Kulturalna. Bezpłatna kultura dla mieszkańców.";22000.00;234
+18_nowa_huta.csv;dp_punkty_grosze;BO.D18.49/26;"Nowohucka Biblioteka Otwarta e-booki i audiobooki";45000.00;224
+18_nowa_huta.csv;dp_punkty_grosze;BO.D18.35/26;"Bliżej kultury z Klubem Jędruś po Małopolsce";40000.00;182
+18_nowa_huta.csv;dp_punkty_grosze;BO.D18.13/26;"Bilety na wydarzenia kulturalne dla seniorów z Nowej Huty";36000.00;163
+18_nowa_huta.csv;dp_punkty_grosze;BO.D18.29/26;"Polowanie na Ukwiecony Plac Centralny";84600.00;145
+18_nowa_huta.csv;dp_punkty_grosze;BO.D18.12/26;"Zajęcia biegowe dla mieszkańców dzielnicy XVIII Nowa Huta";8200.00;132
+18_nowa_huta.csv;dp_punkty_grosze;BO.D18.19/26;"Biblioteka to jest wszystko - ""Albik i silent disco""";10000.00;57
+ogolnomiejskie.csv;miasto;BO.OM.8/26;"NA RATUNEK! Defibrylatory AED w tramwajach";1819500.00;19763
+ogolnomiejskie.csv;miasto;BO.OM.122/26;"Rentgen w Schronisku dla Zwierząt";270000.00;15173
+ogolnomiejskie.csv;miasto;BO.OM.11/26;"Drzewa dla Krakowa";173000.00;11083
+ogolnomiejskie.csv;miasto;BO.OM.20/26;"Zielone płuca Krakowa";1440000.00;10867
+ogolnomiejskie.csv;miasto;BO.OM.19/26;"Bezpieczny Kraków dzięki monitoringowi";1440000.00;10835
+ogolnomiejskie.csv;miasto;BO.OM.88/26;"Przystanek na kranówkę! - sieć poidełek dla Krakowian";1039500.00;10295
+ogolnomiejskie.csv;miasto;BO.OM.3/26;"PARK JORDANA: WYREMONTUJMY ZNISZCZONE ALEJKI SPACEROWE!";85000.00;9275
+ogolnomiejskie.csv;miasto;BO.OM.77/26;"Zielony Plac przed Muzeum Narodowym";1451000.00;8461
+ogolnomiejskie.csv;miasto;BO.OM.64/26;"Rozbudowa zaplecza magazynowego schroniska dla zwierząt";632100.00;8142
+ogolnomiejskie.csv;miasto;BO.OM.90/26;"Młynówka Królewska - najdłuższy park w Polsce!";1320000.00;7813
+ogolnomiejskie.csv;miasto;BO.OM.15/26;"Kozy na wypasie - zielone kosiarki w Krakowie";210000.00;7574
+ogolnomiejskie.csv;miasto;BO.OM.2/26;"Posadźmy drzewa na miejskich placach!";350000.00;5929
+ogolnomiejskie.csv;miasto;BO.OM.165/26;"Wsparcie STRAŻAKÓW - Zakup pojazdu RATOWNICZEGO";400000.00;5314
+ogolnomiejskie.csv;miasto;BO.OM.18/26;"KRWIODAWCY Z KRAKOWA";50000.00;2648
+ogolnomiejskie.csv;miasto;BO.OM.12/26;"SMOK ROLKARZ przy Błoniach";85000.00;2018
+ogolnomiejskie.csv;zachlanny;BO.OM.8/26;"NA RATUNEK! Defibrylatory AED w tramwajach";1819500.00;19763
+ogolnomiejskie.csv;zachlanny;BO.OM.122/26;"Rentgen w Schronisku dla Zwierząt";270000.00;15173
+ogolnomiejskie.csv;zachlanny;BO.OM.11/26;"Drzewa dla Krakowa";173000.00;11083
+ogolnomiejskie.csv;zachlanny;BO.OM.20/26;"Zielone płuca Krakowa";1440000.00;10867
+ogolnomiejskie.csv;zachlanny;BO.OM.19/26;"Bezpieczny Kraków dzięki monitoringowi";1440000.00;10835
+ogolnomiejskie.csv;zachlanny;BO.OM.88/26;"Przystanek na kranówkę! - sieć poidełek dla Krakowian";1039500.00;10295
+ogolnomiejskie.csv;zachlanny;BO.OM.3/26;"PARK JORDANA: WYREMONTUJMY ZNISZCZONE ALEJKI SPACEROWE!";85000.00;9275
+ogolnomiejskie.csv;zachlanny;BO.OM.77/26;"Zielony Plac przed Muzeum Narodowym";1451000.00;8461
+ogolnomiejskie.csv;zachlanny;BO.OM.64/26;"Rozbudowa zaplecza magazynowego schroniska dla zwierząt";632100.00;8142
+ogolnomiejskie.csv;zachlanny;BO.OM.90/26;"Młynówka Królewska - najdłuższy park w Polsce!";1320000.00;7813
+ogolnomiejskie.csv;zachlanny;BO.OM.15/26;"Kozy na wypasie - zielone kosiarki w Krakowie";210000.00;7574
+ogolnomiejskie.csv;zachlanny;BO.OM.2/26;"Posadźmy drzewa na miejskich placach!";350000.00;5929
+ogolnomiejskie.csv;zachlanny;BO.OM.165/26;"Wsparcie STRAŻAKÓW - Zakup pojazdu RATOWNICZEGO";400000.00;5314
+ogolnomiejskie.csv;zachlanny;BO.OM.18/26;"KRWIODAWCY Z KRAKOWA";50000.00;2648
+ogolnomiejskie.csv;zachlanny;BO.OM.12/26;"SMOK ROLKARZ przy Błoniach";85000.00;2018
+ogolnomiejskie.csv;dp_budzet_zl;BO.OM.8/26;"NA RATUNEK! Defibrylatory AED w tramwajach";1819500.00;19763
+ogolnomiejskie.csv;dp_budzet_zl;BO.OM.122/26;"Rentgen w Schronisku dla Zwierząt";270000.00;15173
+ogolnomiejskie.csv;dp_budzet_zl;BO.OM.11/26;"Drzewa dla Krakowa";173000.00;11083
+ogolnomiejskie.csv;dp_budzet_zl;BO.OM.20/26;"Zielone płuca Krakowa";1440000.00;10867
+ogolnomiejskie.csv;dp_budzet_zl;BO.OM.19/26;"Bezpieczny Kraków dzięki monitoringowi";1440000.00;10835
+ogolnomiejskie.csv;dp_budzet_zl;BO.OM.88/26;"Przystanek na kranówkę! - sieć poidełek dla Krakowian";1039500.00;10295
+ogolnomiejskie.csv;dp_budzet_zl;BO.OM.3/26;"PARK JORDANA: WYREMONTUJMY ZNISZCZONE ALEJKI SPACEROWE!";85000.00;9275
+ogolnomiejskie.csv;dp_budzet_zl;BO.OM.64/26;"Rozbudowa zaplecza magazynowego schroniska dla zwierząt";632100.00;8142
+ogolnomiejskie.csv;dp_budzet_zl;BO.OM.15/26;"Kozy na wypasie - zielone kosiarki w Krakowie";210000.00;7574
+ogolnomiejskie.csv;dp_budzet_zl;BO.OM.2/26;"Posadźmy drzewa na miejskich placach!";350000.00;5929
+ogolnomiejskie.csv;dp_budzet_zl;BO.OM.165/26;"Wsparcie STRAŻAKÓW - Zakup pojazdu RATOWNICZEGO";400000.00;5314
+ogolnomiejskie.csv;dp_budzet_zl;BO.OM.67/26;"ŁĄCZYMY BRONOWICKIE PARKI - WRACAMY";435000.00;4671
+ogolnomiejskie.csv;dp_budzet_zl;BO.OM.50/26;"Pętla Pychowicka - Rowerowy Flow dla Każdego";400000.00;4607
+ogolnomiejskie.csv;dp_budzet_zl;BO.OM.41/26;"Jaśniej tam, gdzie trzeba - ciemniejsze niebo nad Krakowem";185000.00;4218
+ogolnomiejskie.csv;dp_budzet_zl;BO.OM.1/26;"W0ŁYŃ 1943 PAMIĘTAMy";250000.00;3271
+ogolnomiejskie.csv;dp_budzet_zl;BO.OM.126/26;"BEZPIECZNY RATOWNIK - BEZPIECZNY NOWOHUCIANIN";280000.00;2891
+ogolnomiejskie.csv;dp_budzet_zl;BO.OM.18/26;"KRWIODAWCY Z KRAKOWA";50000.00;2648
+ogolnomiejskie.csv;dp_budzet_zl;BO.OM.56/26;"Niech stanie się światłość! (Park Lotników)";230000.00;2539
+ogolnomiejskie.csv;dp_budzet_zl;BO.OM.111/26;"Wakacyjna Wypożyczalnia Kajaków na Zalewie Nowohuckim";179100.00;2261
+ogolnomiejskie.csv;dp_budzet_zl;BO.OM.157/26;"Wakacje w Krakowie";134150.00;2164
+ogolnomiejskie.csv;dp_budzet_zl;BO.OM.12/26;"SMOK ROLKARZ przy Błoniach";85000.00;2018
+ogolnomiejskie.csv;dp_budzet_zl;BO.OM.148/26;"Letnie kino plenerowe nad Zalewem Nowohuckim";122000.00;1609
+ogolnomiejskie.csv;dp_budzet_zl;BO.OM.35/26;"Gniazdo za bociana - platformy na bocianie gniazda";150000.00;1476
+ogolnomiejskie.csv;dp_budzet_zl;BO.OM.150/26;"Seniorzy do kultury - bilety i warsztaty dla Krakowa";52000.00;1255
+ogolnomiejskie.csv;dp_budzet_zl;BO.OM.153/26;"Ja wszystko zrobię sam/sama!";66975.00;1214
+ogolnomiejskie.csv;dp_budzet_zl;BO.OM.53/26;"Samodzielna za kierownicą - warsztaty dla kobiet";50000.00;1040
+ogolnomiejskie.csv;dp_budzet_zl;BO.OM.14/26;"Z muzyką przez Kraków";88000.00;698
+ogolnomiejskie.csv;dp_budzet_zl;BO.OM.110/26;"Strawa pod Kopcem Wandy - Przywitanie Lata";100000.00;614
+ogolnomiejskie.csv;dp_budzet_zl;BO.OM.114/26;"Kopiec Wandy LIVE: zachód słońca i panorama Krakowa";64000.00;399
+ogolnomiejskie.csv;dp_punkty_grosze;BO.OM.8/26;"NA RATUNEK! Defibrylatory AED w tramwajach";1819500.00;19763
+ogolnomiejskie.csv;dp_punkty_grosze;BO.OM.122/26;"Rentgen w Schronisku dla Zwierząt";270000.00;15173
+ogolnomiejskie.csv;dp_punkty_grosze;BO.OM.11/26;"Drzewa dla Krakowa";173000.00;11083
+ogolnomiejskie.csv;dp_punkty_grosze;BO.OM.20/26;"Zielone płuca Krakowa";1440000.00;10867
+ogolnomiejskie.csv;dp_punkty_grosze;BO.OM.19/26;"Bezpieczny Kraków dzięki monitoringowi";1440000.00;10835
+ogolnomiejskie.csv;dp_punkty_grosze;BO.OM.88/26;"Przystanek na kranówkę! - sieć poidełek dla Krakowian";1039500.00;10295
+ogolnomiejskie.csv;dp_punkty_grosze;BO.OM.3/26;"PARK JORDANA: WYREMONTUJMY ZNISZCZONE ALEJKI SPACEROWE!";85000.00;9275
+ogolnomiejskie.csv;dp_punkty_grosze;BO.OM.64/26;"Rozbudowa zaplecza magazynowego schroniska dla zwierząt";632100.00;8142
+ogolnomiejskie.csv;dp_punkty_grosze;BO.OM.15/26;"Kozy na wypasie - zielone kosiarki w Krakowie";210000.00;7574
+ogolnomiejskie.csv;dp_punkty_grosze;BO.OM.2/26;"Posadźmy drzewa na miejskich placach!";350000.00;5929
+ogolnomiejskie.csv;dp_punkty_grosze;BO.OM.165/26;"Wsparcie STRAŻAKÓW - Zakup pojazdu RATOWNICZEGO";400000.00;5314
+ogolnomiejskie.csv;dp_punkty_grosze;BO.OM.67/26;"ŁĄCZYMY BRONOWICKIE PARKI - WRACAMY";435000.00;4671
+ogolnomiejskie.csv;dp_punkty_grosze;BO.OM.50/26;"Pętla Pychowicka - Rowerowy Flow dla Każdego";400000.00;4607
+ogolnomiejskie.csv;dp_punkty_grosze;BO.OM.41/26;"Jaśniej tam, gdzie trzeba - ciemniejsze niebo nad Krakowem";185000.00;4218
+ogolnomiejskie.csv;dp_punkty_grosze;BO.OM.1/26;"W0ŁYŃ 1943 PAMIĘTAMy";250000.00;3271
+ogolnomiejskie.csv;dp_punkty_grosze;BO.OM.126/26;"BEZPIECZNY RATOWNIK - BEZPIECZNY NOWOHUCIANIN";280000.00;2891
+ogolnomiejskie.csv;dp_punkty_grosze;BO.OM.18/26;"KRWIODAWCY Z KRAKOWA";50000.00;2648
+ogolnomiejskie.csv;dp_punkty_grosze;BO.OM.56/26;"Niech stanie się światłość! (Park Lotników)";230000.00;2539
+ogolnomiejskie.csv;dp_punkty_grosze;BO.OM.111/26;"Wakacyjna Wypożyczalnia Kajaków na Zalewie Nowohuckim";179100.00;2261
+ogolnomiejskie.csv;dp_punkty_grosze;BO.OM.157/26;"Wakacje w Krakowie";134150.00;2164
+ogolnomiejskie.csv;dp_punkty_grosze;BO.OM.12/26;"SMOK ROLKARZ przy Błoniach";85000.00;2018
+ogolnomiejskie.csv;dp_punkty_grosze;BO.OM.148/26;"Letnie kino plenerowe nad Zalewem Nowohuckim";122000.00;1609
+ogolnomiejskie.csv;dp_punkty_grosze;BO.OM.35/26;"Gniazdo za bociana - platformy na bocianie gniazda";150000.00;1476
+ogolnomiejskie.csv;dp_punkty_grosze;BO.OM.150/26;"Seniorzy do kultury - bilety i warsztaty dla Krakowa";52000.00;1255
+ogolnomiejskie.csv;dp_punkty_grosze;BO.OM.153/26;"Ja wszystko zrobię sam/sama!";66975.00;1214
+ogolnomiejskie.csv;dp_punkty_grosze;BO.OM.53/26;"Samodzielna za kierownicą - warsztaty dla kobiet";50000.00;1040
+ogolnomiejskie.csv;dp_punkty_grosze;BO.OM.14/26;"Z muzyką przez Kraków";88000.00;698
+ogolnomiejskie.csv;dp_punkty_grosze;BO.OM.110/26;"Strawa pod Kopcem Wandy - Przywitanie Lata";100000.00;614
+ogolnomiejskie.csv;dp_punkty_grosze;BO.OM.114/26;"Kopiec Wandy LIVE: zachód słońca i panorama Krakowa";64000.00;399
